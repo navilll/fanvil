@@ -1,0 +1,3181 @@
+{
+  "importedAt": "2026-10-20T09:56:37.508Z",
+  "source": "https://fanvil.com",
+  "categories": [
+    {
+      "url": "/products/p1/index.html",
+      "title": "SIP Phones",
+      "slug": "sip-phones"
+    },
+    {
+      "url": "/products/p1/a se/index.html",
+      "title": "A Series Android Touch Screen IP Phone",
+      "slug": "a-series-android-touch-screen-ip-phone"
+    },
+    {
+      "url": "/products/p1/v series ip phone/index.html",
+      "title": "V Series Business IP Phone",
+      "slug": "v-series-business-ip-phone"
+    },
+    {
+      "url": "/products/p1/x/index.html",
+      "title": "X Series IP Phone/Call Center Phone",
+      "slug": "x-series-ip-phone-call-center-phone"
+    },
+    {
+      "url": "/products/p1/xu/index.html",
+      "title": "XU Series Business IP Phone",
+      "slug": "xu-series-business-ip-phone"
+    },
+    {
+      "url": "/products/p1/x300/index.html",
+      "title": "X300 Series Business IP Phone",
+      "slug": "x300-series-business-ip-phone"
+    },
+    {
+      "url": "/products/p1/h xiliejiudianhuaji/index.html",
+      "title": "H Series Hotel IP Phone",
+      "slug": "h-series-hotel-ip-phone"
+    },
+    {
+      "url": "/products/p5/index.html",
+      "title": "SIP Security Industry Products",
+      "slug": "sip-security-industry-products"
+    },
+    {
+      "url": "/products/p5/i6 series high-end video door phone/index.html",
+      "title": "Door Phone",
+      "slug": "door-phone"
+    },
+    {
+      "url": "/products/p5/sipshineiji/index.html",
+      "title": "Indoor Station",
+      "slug": "indoor-station"
+    },
+    {
+      "url": "/products/p5/access control/index.html",
+      "title": "Security Accessories",
+      "slug": "security-accessories"
+    },
+    {
+      "url": "/products/p5/sip duijiang2/index.html",
+      "title": "Audio/Video Intercom",
+      "slug": "audio-video-intercom"
+    },
+    {
+      "url": "/products/p5/wulianwangwangguan_1/index.html",
+      "title": "Audio/Video Gateway & Paging",
+      "slug": "audio-video-gateway-paging"
+    },
+    {
+      "url": "/products/p5/nu/index.html",
+      "title": "Nurse Console Phone",
+      "slug": "nurse-console-phone"
+    },
+    {
+      "url": "/products/p5/sip speaker/index.html",
+      "title": "SIP Speaker",
+      "slug": "sip-speaker"
+    },
+    {
+      "url": "/products/p5/keshixunhutaihuaji/index.html",
+      "title": "Console IP Phone",
+      "slug": "console-ip-phone"
+    },
+    {
+      "url": "/products/p5/kit1/index.html",
+      "title": "Kit",
+      "slug": "kit"
+    },
+    {
+      "url": "/products/medi/index.html",
+      "title": "Media Gateway",
+      "slug": "media-gateway"
+    },
+    {
+      "url": "/products/medi/fx/index.html",
+      "title": "FXS VoIP Gateway",
+      "slug": "fxs-voip-gateway"
+    },
+    {
+      "url": "/products/medi/fxo voip gateway/index.html",
+      "title": "FXO VoIP Gateway",
+      "slug": "fxo-voip-gateway"
+    },
+    {
+      "url": "/products/medi/dig/index.html",
+      "title": "Digital VoIP Gateway",
+      "slug": "digital-voip-gateway"
+    },
+    {
+      "url": "/products/2/index.html",
+      "title": "2-Wire Products",
+      "slug": "2-wire-products"
+    },
+    {
+      "url": "/products/2/2-wire/index.html",
+      "title": "2-Wire Converter",
+      "slug": "2-wire-converter"
+    },
+    {
+      "url": "/products/2/2-wir/index.html",
+      "title": "2-Wire PoE Switch",
+      "slug": "2-wire-poe-switch"
+    },
+    {
+      "url": "/products/2/2-wi/index.html",
+      "title": "2-Wire IP Phone",
+      "slug": "2-wire-ip-phone"
+    },
+    {
+      "url": "/products/headset/index.html",
+      "title": "Headset",
+      "slug": "headset"
+    },
+    {
+      "url": "/products/fdms/index.html",
+      "title": "Service Platform",
+      "slug": "service-platform"
+    },
+    {
+      "url": "/products/peijian/index.html",
+      "title": "Accessories",
+      "slug": "accessories"
+    }
+  ],
+  "products": [
+    {
+      "name": "A10 Series SIP mini Intercom",
+      "slug": "a10-series-sip-mini-intercom",
+      "category": "Audio/Video Intercom",
+      "categorySlug": "audio-video-intercom",
+      "source": "https://fanvil.com/products/p5/sip%20duijiang2/20230927/8566.html",
+      "description": "Fanvil A10 Series SIP mini intercoms are designed for indoor scenes with security, intercom, and broadcasting functionality. They have a compact and fashionable appearance, featuring 3 detachable function buttons that can be customized according to your needs. They have rich functions such as HD audio, IP54 waterproof and dustproof, and built-in 2.4G & 5G Wi-Fi (A10W/A10W-E), providing a high-quality communication experience for the user. Moreover, they support wall mountable(A10/A10W) and standard 86 box embedded(A10-E/A10W-E) installation for more indoor application scenarios.",
+      "features": [],
+      "image": "/assets/fanvil/ba9004a5eb5672.png",
+      "gallery": [
+        "/assets/fanvil/41070e2ab853b0.png",
+        "/assets/fanvil/9da507482c3fb1.png",
+        "/assets/fanvil/b8650da8579865.png"
+      ],
+      "categorySlugs": [
+        "audio-video-intercom",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "A11 Audio Intercom",
+      "slug": "a11-audio-intercom",
+      "category": "Audio/Video Intercom",
+      "categorySlug": "audio-video-intercom",
+      "source": "https://fanvil.com/products/p5/sip%20duijiang2/20260407/10322.html",
+      "description": "Fanvil A11 Audio Intercom is built for harsh outdoor environments. Featuring a 5W high-power speaker, turbine acoustic design, and dual-microphone noise reduction, it delivers clear two-way communication even in noisy conditions.With a stainless steel front panel, aluminum alloy housing, and IP66 & IK10 protection, it offers excellent resistance to water, dust, corrosion, and impact — ensuring reliable 24/7 outdoor performance.",
+      "features": [],
+      "image": "/assets/fanvil/b3369221c56e1a.png",
+      "gallery": [
+        "/assets/fanvil/5c95bf96ac3b9f.png",
+        "/assets/fanvil/0b21cef6ca1908.png"
+      ],
+      "categorySlugs": [
+        "audio-video-intercom",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "A11V Video Intercom",
+      "slug": "a11v-video-intercom",
+      "category": "Audio/Video Intercom",
+      "categorySlug": "audio-video-intercom",
+      "source": "https://fanvil.com/products/p5/sip%20duijiang2/20260407/10323.html",
+      "description": "Fanvil A11V Video Intercom is built for harsh outdoor environments. Featuring a 4MP wide-angle camera with infrared illumination and HDR, it delivers clear video day and night. With a 5W speaker, turbine acoustic design, and dual-mic noise reduction, it ensures clear two-way communication in noisy conditions. Its stainless steel panel, aluminum alloy housing, and IP66 & IK10 protection provide reliable 24/7 outdoor performance.",
+      "features": [],
+      "image": "/assets/fanvil/2c79742a9c9978.png",
+      "gallery": [
+        "/assets/fanvil/99628bda4d2dc5.png",
+        "/assets/fanvil/15814b3cea514e.png"
+      ],
+      "categorySlugs": [
+        "audio-video-intercom",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "A12 Audio Intercom",
+      "slug": "a12-audio-intercom",
+      "category": "Audio/Video Intercom",
+      "categorySlug": "audio-video-intercom",
+      "source": "https://fanvil.com/products/p5/sip%20duijiang2/20240924/9114.html",
+      "description": "Fanvil A12 audio intercom is a brand-new device featuring a built-in 10W speaker and a unique turbo sound chamber design, delivering impressive audio performance. It utilizes Fanvil's advanced dual-microphone noise reduction technology and voice enhancement algorithms, ensuring clear audio capture even in noisy environments. Additionally, it combines a stainless steel panel with an integrated aluminum alloy structure, making it not only aesthetically pleasing but also corrosion-resistant, and suitable for various harsh environments.",
+      "features": [],
+      "image": "/assets/fanvil/44526d03dbb058.png",
+      "gallery": [
+        "/assets/fanvil/5719d73c40d479.png",
+        "/assets/fanvil/6b686986409b0e.png",
+        "/assets/fanvil/a52ba095c37321.png"
+      ],
+      "categorySlugs": [
+        "audio-video-intercom",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "A12V Video Intercom",
+      "slug": "a12v-video-intercom",
+      "category": "Audio/Video Intercom",
+      "categorySlug": "audio-video-intercom",
+      "source": "https://fanvil.com/products/p5/sip%20duijiang2/20241211/9306.html",
+      "description": "Fanvil A12V Video Intercom is a brand-new intercom featuring a 10W speaker and turbo sound chamber for powerful sound quality. With Fanvil’s advanced dual-microphone noise reduction and voice enhancement technology, it captures clear audio even in challenging environments. Equipped with a 4MP starlight wide-angle camera with built-in infrared lighting and HDR technology, it ensures excellent imaging. Designed with a unique combination of a stainless-steel panel and integrated aluminum alloy structure, the A12V stands out with exceptional corrosion resistance and a high protection rating, making it highly durable and adaptable to diverse environments.",
+      "features": [],
+      "image": "/assets/fanvil/dc7b8c6701253a.png",
+      "gallery": [
+        "/assets/fanvil/04d7fa222cd5ab.png",
+        "/assets/fanvil/8e5348fdc1b9f4.png",
+        "/assets/fanvil/39e8549c4e5161.png"
+      ],
+      "categorySlugs": [
+        "audio-video-intercom",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "A201 Ceiling Speaker",
+      "slug": "a201-ceiling-speaker",
+      "category": "SIP Speaker",
+      "categorySlug": "sip-speaker",
+      "source": "https://fanvil.com/products/p5/sip%20speaker/20241126/9235.html",
+      "description": "Fanvil A201 ceiling speaker is a commercial-grade IP audio terminal. It can function independently as an audio system or integrate with external systems such as unified communication systems, video surveillance systems, Fanvil broadcast & intercom system, access control systems, digital billboards, and fire alarm systems, facilitating unified configuration and operation, suitable for most indoor environments.",
+      "features": [],
+      "image": "/assets/fanvil/eb8eeb25ba41f9.png",
+      "gallery": [
+        "/assets/fanvil/428f11f8496b42.png",
+        "/assets/fanvil/23b5ce539141c4.png",
+        "/assets/fanvil/83ee4733c0cba8.png"
+      ],
+      "categorySlugs": [
+        "sip-speaker",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "A212 Wall-mounted Speaker",
+      "slug": "a212-wall-mounted-speaker",
+      "category": "SIP Speaker",
+      "categorySlug": "sip-speaker",
+      "source": "https://fanvil.com/products/p5/sip%20speaker/20240829/9079.html",
+      "description": "Fanvil A212 wall-mounted speaker is a commercial-grade IP audio terminal. It can function independently as an audio system or integrate with external systems such as unified communication systems, video surveillance systems, Fanvil broadcast & intercom system, access control systems, digital billboards, and fire alarm systems, facilitating unified configuration and operation.",
+      "features": [],
+      "image": "/assets/fanvil/1d4eced4cabb12.png",
+      "gallery": [
+        "/assets/fanvil/2059c8472b18ec.png",
+        "/assets/fanvil/18c4dbd35d8119.png",
+        "/assets/fanvil/e26d1e6bca147a.png"
+      ],
+      "categorySlugs": [
+        "sip-speaker",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "A233 Horn Speaker",
+      "slug": "a233-horn-speaker",
+      "category": "SIP Speaker",
+      "categorySlug": "sip-speaker",
+      "source": "https://fanvil.com/products/p5/sip%20speaker/20241126/9236.html",
+      "description": "Fanvil A233 horn speaker is a commercial-grade IP audio terminal. It can function independently as an audio system or integrate with external systems such as unified communication systems, video surveillance systems, Fanvil broadcast & intercom system, access control systems, digital billboards, and fire alarm systems, facilitating unified configuration and operation. The IP66 protection rating ensures effective waterproofing and dustproofing, making it suitable for most outdoor environments.",
+      "features": [],
+      "image": "/assets/fanvil/1ef141de03a097.png",
+      "gallery": [
+        "/assets/fanvil/24c9962c63110c.png",
+        "/assets/fanvil/a39073642b361d.png",
+        "/assets/fanvil/ac69f551aa22b0.png"
+      ],
+      "categorySlugs": [
+        "sip-speaker",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "A308i/A308 Android Console IP Phone",
+      "slug": "a308i-a308-android-console-ip-phone",
+      "category": "A Series Android Touch Screen IP Phone",
+      "categorySlug": "a-series-android-touch-screen-ip-phone",
+      "source": "https://fanvil.com/products/p1/a%20se/20240611/8857.html",
+      "description": "Fanvil A308i/A308 is an Android console IP phone that integrates audio and video applications. Running on Android 9.0, it supports third-party app installations. Featuring an intelligent speech algorithm and a gooseneck microphone, the A308i/A308 enables full-duplex voice calls with a maximum volume of 90dB. Its built-in 5 mega-pixel adjustable camera offers high-definition audio and video calling. Additionally, the A308i/A308 is equipped with a versatile bracket for both desktop and wall-mounted installations, accommodating various setup requirements.",
+      "features": [],
+      "image": "/assets/fanvil/0aa0187946612a.png",
+      "gallery": [
+        "/assets/fanvil/5e82ec19eb7c7d.png",
+        "/assets/fanvil/87c964808fd8b3.png",
+        "/assets/fanvil/b92450ddc88f25.png",
+        "/assets/fanvil/00ae60de5ae91d.png",
+        "/assets/fanvil/1ddd6ff5cdaec5.png",
+        "/assets/fanvil/f7047b9b8a085a.png"
+      ],
+      "categorySlugs": [
+        "a-series-android-touch-screen-ip-phone",
+        "sip-phones",
+        "console-ip-phone",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "A320 Android Touch Screen IP Phone",
+      "slug": "a320-android-touch-screen-ip-phone",
+      "category": "A Series Android Touch Screen IP Phone",
+      "categorySlug": "a-series-android-touch-screen-ip-phone",
+      "source": "https://fanvil.com/products/p1/a%20se/20231025/8621.html",
+      "description": "Fanvil A320 is a high-end enterprise IP phone running on Android 9.0. It offers a seamless touch operation experience with 116 DSS keys, a 10.1-inch color touch screen, Wi-Fi, and Bluetooth. This makes daily communication smart and simple. With a built-in adjustable camera and HD handset, it provides excellent audio and video for group conferences. Compatible with SIP protocol, it's perfect for office or management centers, supporting functions like video calls, intercom, and monitoring.",
+      "features": [],
+      "image": "/assets/fanvil/3d0e94cb26c183.png",
+      "gallery": [
+        "/assets/fanvil/775e41496b854a.png",
+        "/assets/fanvil/27b9fe2719ddb2.png",
+        "/assets/fanvil/db375874e48700.png"
+      ],
+      "categorySlugs": [
+        "a-series-android-touch-screen-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "A320i Android Touch Screen Console IP Phone",
+      "slug": "a320i-android-touch-screen-console-ip-phone",
+      "category": "A Series Android Touch Screen IP Phone",
+      "categorySlug": "a-series-android-touch-screen-ip-phone",
+      "source": "https://fanvil.com/products/p1/a%20se/20231025/8620.html",
+      "description": "A320i is tailored for industry use, featuring a gooseneck microphone and HD hands-free calling. With 116 DSS keys, a 10.1-inch touch screen, Wi-Fi, and Bluetooth, it streamlines daily communication. Equipped with an adjustable camera and an HD PTM handset, it enhances audio and video experiences for group conferences. Compatible with SIP, it's perfect for management or command centers, offering functions like video calls, intercom, monitoring, and broadcasting.",
+      "features": [],
+      "image": "/assets/fanvil/87c92784579c59.png",
+      "gallery": [
+        "/assets/fanvil/bb95673dc5e345.png",
+        "/assets/fanvil/3666a03344aac3.png",
+        "/assets/fanvil/60fc4657a020b3.png",
+        "/assets/fanvil/37608c31342bba.png",
+        "/assets/fanvil/1c83bac2885be9.png",
+        "/assets/fanvil/f8d747f9620510.png"
+      ],
+      "categorySlugs": [
+        "a-series-android-touch-screen-ip-phone",
+        "sip-phones",
+        "console-ip-phone",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "A320i Nurse Console Phone",
+      "slug": "a320i-nurse-console-phone",
+      "category": "Nurse Console Phone",
+      "categorySlug": "nurse-console-phone",
+      "source": "https://fanvil.com/products/p5/nu/20250108/9394.html",
+      "description": "Fanvil Nurse Console Phone A320i (white), utilizing IP and SIP protocol, is an ideal solution for Nursing Homes, Clinics, and other similar facilities like assisted living centers. Designed to provide nurse call and emergency call solutions for caregivers, elders, and patients. The built-in adjustable camera and goose neck microphone, provide 2-way audio and video communication with bedside station or door phone. It also built-in broadcasting function for emergency announcement, zone paging or paging a single device.",
+      "features": [],
+      "image": "/assets/fanvil/a0d3a942866e99.png",
+      "gallery": [
+        "/assets/fanvil/12885dc3de1564.png",
+        "/assets/fanvil/ebf1f850024410.png",
+        "/assets/fanvil/63ab1670722dc7.png"
+      ],
+      "categorySlugs": [
+        "nurse-console-phone",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "A32i Android Console IP Phone",
+      "slug": "a32i-android-console-ip-phone",
+      "category": "A Series Android Touch Screen IP Phone",
+      "categorySlug": "a-series-android-touch-screen-ip-phone",
+      "source": "https://fanvil.com/products/p1/a%20se/20231025/8622.html",
+      "description": "Featuring a Goose-neck speaker and a large touch screen, Fanvil A32i is an Android console IP phone with stylish outlook and powerful functions. As a mini management device, Fanvil A32i caters to the management requirements in small and medium control centers and helps to level-up the daily management efficiency and the ability to handle any emergency.",
+      "features": [],
+      "image": "/assets/fanvil/33aa450aebbb9e.png",
+      "gallery": [
+        "/assets/fanvil/376b6d0b429f19.png",
+        "/assets/fanvil/7d67816445ac66.png",
+        "/assets/fanvil/6a616ad6217e13.png",
+        "/assets/fanvil/74660eb30cfb86.png"
+      ],
+      "categorySlugs": [
+        "a-series-android-touch-screen-ip-phone",
+        "sip-phones",
+        "console-ip-phone",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "A513W Video Speaker",
+      "slug": "a513w-video-speaker",
+      "category": "SIP Speaker",
+      "categorySlug": "sip-speaker",
+      "source": "https://fanvil.com/products/p5/sip%20speaker/20260713/10715.html",
+      "description": "Fanvil A513W is a video speaker designed for complex outdoor environments, integrating broadcast, monitoring, and intercom into a single, all-in-one smart solution. With HD audio and video, intelligent integration, and flexible deployment, it supports a wide range of applications, including public announcements, remote communication, site monitoring, and emergency response. Supporting seamless integration with external devices and reliable outdoor protection, A513W delivers stable and efficient communication for a variety of outdoor scenarios.",
+      "features": [],
+      "image": "/assets/fanvil/6080183b92ccfc.png",
+      "gallery": [
+        "/assets/fanvil/087ba80c248d4f.png",
+        "/assets/fanvil/27cfcfb5b8ec00.png",
+        "/assets/fanvil/edf8de53173b62.png"
+      ],
+      "categorySlugs": [
+        "sip-speaker",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "BK01/BK05 Bluetooth Key",
+      "slug": "bk01-bk05-bluetooth-key",
+      "category": "Security Accessories",
+      "categorySlug": "security-accessories",
+      "source": "https://fanvil.com/products/p5/access%20control/20260529/10513.html",
+      "description": "The Fanvil BK01/05 is a compact, multifunctional Bluetooth key featuring a built-in BLE communication module, enabling stable connections with indoor stations. Equipped with programmable physical buttons, it supports access control, shortcut operations, and IoT linkage, making it ideal for diverse modern scenarios.",
+      "features": [],
+      "image": "/assets/fanvil/14fd8f480491ae.png",
+      "gallery": [
+        "/assets/fanvil/68ef12e975184d.png",
+        "/assets/fanvil/fc46f41102a9d7.png",
+        "/assets/fanvil/314a86607df9fc.png"
+      ],
+      "categorySlugs": [
+        "security-accessories",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "Broadcast and Intercom System",
+      "slug": "broadcast-and-intercom-system",
+      "category": "Service Platform",
+      "categorySlug": "service-platform",
+      "source": "https://fanvil.com/products/fdms/20240715/8952.html",
+      "description": "Fanvil broadcast and intercom system utilizes IP communication with SIP hotspot technology, offering video intercom, internal communication, public broadcasting, multi-party communication, real-time recording, and video surveillance in one solution. It connects seamlessly with third-party IP PBX systems to enhance cross-system communication efficiency. Serverless deployment and automatic terminal provision lower costs and simplify maintenance, providing an efficient communication experience.",
+      "features": [],
+      "image": "/assets/fanvil/060c220742c8de.png",
+      "gallery": [
+        "/assets/fanvil/6650a027358b42.png",
+        "/assets/fanvil/9fb8dca657a46d.png",
+        "/assets/fanvil/534c7d0bda62ca.png"
+      ],
+      "categorySlugs": [
+        "service-platform"
+      ]
+    },
+    {
+      "name": "BT20 USB Bluetooth Dongle",
+      "slug": "bt20-usb-bluetooth-dongle",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20220402/7317.html",
+      "description": "BT20 USB BT Dongle is a low-power, small form factor device that can be implemented within offices for connecting their IP phones to available Bluetooth headset. BT20, compatible with a variety of brands of Bluetooth headsets, users can answer / hang up the phone within the Bluetooth communication range. BT20 is Bluetooth specification V4.0, back compatible with Bluetooth 2.0, 2.1 and 3.0 for wide-ranging use.",
+      "features": [],
+      "image": "/assets/fanvil/b97a788c3572cd.png",
+      "gallery": [
+        "/assets/fanvil/67663ef86c13af.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "CL-01 Corridor Light",
+      "slug": "cl-01-corridor-light",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20240516/8840.html",
+      "description": "Fanvil CL-01 is a medical tri-color corridor light that utilizes the 485 protocol for communication and is compatible with Fanvil Y501/Y501-Y series healthcare intercoms. It is primarily installed at the entrance of patient rooms and can display three colors: red, green, and blue. This functionality allows for precise indication of various call levels, aiding medical staff in swiftly identifying room status and enhancing overall efficiency and safety in medical operations.",
+      "features": [],
+      "image": "/assets/fanvil/71f7509d38ec12.png",
+      "gallery": [
+        "/assets/fanvil/5ca83339ff88b1.png",
+        "/assets/fanvil/c46fb23da590b0.png",
+        "/assets/fanvil/a87829716c7770.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "CM60 Portable HD USB Camera",
+      "slug": "cm60-portable-hd-usb-camera",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20220323/7309.html",
+      "description": "Fanvil CM60 Portable HD USB Camera is specially designed for matching with Fanvil high-end IP phones. Fanvil keeps bringing more valuable products to our customers. Considering the updated models in the coming future, Fanvil CM60 was given more powerful features like 1080P resolution, strong flexibility on installation, possessing a cover that protecting privacy and etc.",
+      "features": [],
+      "image": "/assets/fanvil/7c6cd3529595b8.png",
+      "gallery": [
+        "/assets/fanvil/0bbac61edaef8d.png",
+        "/assets/fanvil/3c7e762145e8af.png",
+        "/assets/fanvil/0eca217a9a54f7.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "CMD-01 Corridor Display",
+      "slug": "cmd-01-corridor-display",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20250108/9409.html",
+      "description": "Fanvil CMD-01 is a dual-sided LED corridor display designed for environments such as nursing homes, assisted living centers, and clinics. It connects to the master station A320i via the local network, allowing real-time information updates. It supports text in three colors: red, green, and yellow, providing clear and bright visibility.",
+      "features": [
+        "Fanvil CMD-01 is a dual-sided LED corridor display designed for environments such as nursing homes, assisted living centers, and clinics. It connects to the master station A320i via the local network, allowing real-time information updates. It supports text in three colors: red, green, and yellow, providing clear and bright visibility. Picture Model CMD-01",
+        "LED dot matrix display",
+        "Operating Temperature",
+        "Installation Method"
+      ],
+      "image": "/assets/fanvil/0598ad0ac124b3.png",
+      "gallery": [
+        "/assets/fanvil/23c49494f02bd0.png",
+        "/assets/fanvil/b8efd0a771e1e0.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "DH301B Bluetooth Wireless Headset",
+      "slug": "dh301b-bluetooth-wireless-headset",
+      "category": "Headset",
+      "categorySlug": "headset",
+      "source": "https://fanvil.com/products/headset/20251217/9972.html",
+      "description": "LINKVIL DH301B is a lightweight Bluetooth wireless headset designed for flexible work in the office, at home, or on the move. Bluetooth multipoint keeps a PC and smartphone connected at the same time, making it easy to switch between devices. AI ENC reduces background noise, while voice enhancement helps keep conversations clear. Its flexible mono design can be worn on either ear for comfortable all-day use, and the built-in Busylight shows call status at a glance to help reduce interruptions. Flexible charging via USB-C cable or charging stand adds everyday convenience. The DH301B is a practical choice for professionals who need flexible communication across multiple devices.",
+      "features": [],
+      "image": "/assets/fanvil/741f0cca404cfb.png",
+      "gallery": [
+        "/assets/fanvil/ae09b6ba6e1dd0.png",
+        "/assets/fanvil/44ba8999c43b81.png",
+        "/assets/fanvil/d19e5e631f9896.png"
+      ],
+      "categorySlugs": [
+        "headset"
+      ]
+    },
+    {
+      "name": "DH301D DECT Wireless Headset",
+      "slug": "dh301d-dect-wireless-headset",
+      "category": "Headset",
+      "categorySlug": "headset",
+      "source": "https://fanvil.com/products/headset/20251204/9952.html",
+      "description": "LINKVIL DH301D DECT Wireless Headset is designed for efficient, professional communication across a range of work environments. Combining DECT and Bluetooth 5.3 connectivity, it supports flexible connections to computers, mobile devices, and VoIP phones, making it suitable for open offices, home offices, and hybrid work. AI Environmental Noise Cancellation (AI ENC) and voice enhancement help reduce background noise and improve voice clarity in busy environments, while the 32 mm speaker supports clear, natural audio for calls and media. Stable DECT connectivity gives users greater freedom to move around the workspace while staying connected.",
+      "features": [],
+      "image": "/assets/fanvil/3effe4dd71b761.png",
+      "gallery": [
+        "/assets/fanvil/4c5f923da9ccc5.png",
+        "/assets/fanvil/33c47b95247a3c.png",
+        "/assets/fanvil/581387bc96df62.png"
+      ],
+      "categorySlugs": [
+        "headset"
+      ]
+    },
+    {
+      "name": "DH301D Pro DECT Wireless Headset",
+      "slug": "dh301d-pro-dect-wireless-headset",
+      "category": "Headset",
+      "categorySlug": "headset",
+      "source": "https://fanvil.com/products/headset/20260422/10375.html",
+      "description": "LINKVIL DH301D Pro is an advanced DECT Wireless Headset with a multi-functional base designed for professional, high-efficiency communication. Combining dual-mode DECT & Bluetooth connectivity, it seamlessly switches between PC, mobile devices, or VoIP phone. The integrated DECT base serves as a charging dock, DECT receiver, and hands-free speakerphone, allowing effortless call management with one-touch switching between private headset mode and speaker mode. Equipped with AI noise cancellation, voice enhancement, and a 270° rotatable microphone boom, the DH301D Pro ensures crystal-clear conversations even in noisy environments. With long-range DECT stability, Bluetooth 5.3 flexibility, the DH301D Pro delivers a unified and convenient experience for hybrid work, mobile collaboration, and professional communications.",
+      "features": [],
+      "image": "/assets/fanvil/9cf8db908fef73.png",
+      "gallery": [
+        "/assets/fanvil/57b5c80a8952ca.png",
+        "/assets/fanvil/05b15b1d8b8eb6.png",
+        "/assets/fanvil/ef20db1b64fc6e.png"
+      ],
+      "categorySlugs": [
+        "headset"
+      ]
+    },
+    {
+      "name": "DH401B OWS Bluetooth Headset",
+      "slug": "dh401b-ows-bluetooth-headset",
+      "category": "Headset",
+      "categorySlug": "headset",
+      "source": "https://fanvil.com/products/headset/20251204/9951.html",
+      "description": "LINKVIL DH401B OWS Bluetooth Headset is a lightweight open-ear headset designed for clear and flexible communication in the office, at home, or on the move. Its open-ear ear-hook design avoids in-ear contact and helps users stay aware of their surroundings. Bluetooth 5.4 multipoint keeps two devices connected for easy switching between a PC and smartphone, while dual-microphone AI ENC helps reduce background noise for clearer voice pickup. The portable charging case extends total talk time to up to 23 h and displays the remaining battery level at a glance. Lightweight, portable, and easy to use, the DH401B is a practical choice for everyday professional communication.",
+      "features": [],
+      "image": "/assets/fanvil/b68b160e378322.png",
+      "gallery": [
+        "/assets/fanvil/9eb5af3b754aac.png",
+        "/assets/fanvil/a528fedf26c50c.png",
+        "/assets/fanvil/8ddfe787c1b1d5.png"
+      ],
+      "categorySlugs": [
+        "headset"
+      ]
+    },
+    {
+      "name": "DH602D Hybrid DECT & Bluetooth Headset",
+      "slug": "dh602d-hybrid-dect-bluetooth-headset",
+      "category": "Headset",
+      "categorySlug": "headset",
+      "source": "https://fanvil.com/products/headset/20260624/10606.html",
+      "description": "The LINKVIL DH602D is a Hybrid DECT & Bluetooth wireless headset built for modern business communication. It combines the stability of DECT with the flexibility of Bluetooth, allowing professionals to move freely between PCs, mobile devices, and IP phones without interrupting the workflows. Equipped with AI-powered 3-microphone noise cancellation and a serviceable design featuring a replaceable battery and ear cushions, the DH602D delivers exceptional call clarity, long-term reliability, and lower maintenance costs—making it the ideal headset for hybrid offices and call-intensive workplaces.",
+      "features": [],
+      "image": "/assets/fanvil/66acc91696929c.png",
+      "gallery": [
+        "/assets/fanvil/9192a072cb4e11.png",
+        "/assets/fanvil/030ff3e0005e96.png",
+        "/assets/fanvil/254343b1b1f5be.png"
+      ],
+      "categorySlugs": [
+        "headset"
+      ]
+    },
+    {
+      "name": "DS101 Desktop Stand",
+      "slug": "ds101-desktop-stand",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20220511/7815.html",
+      "description": "DS101 is a desktop bracket accessory package when the indoor station needs to be desktop installation. It is suitable for i53W/i52W/i51W indoor station, which is easy to install and save space.",
+      "features": [],
+      "image": "/assets/fanvil/ab0cdf13ff0e91.png",
+      "gallery": [
+        "/assets/fanvil/74989983e59e46.png",
+        "/assets/fanvil/556eba900590ce.png",
+        "/assets/fanvil/3886f0adf61e9b.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "DS102 Desktop Stand",
+      "slug": "ds102-desktop-stand",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20220511/7818.html",
+      "description": "DS102 is a desktop bracket accessory package when the indoor station to be desktop installation. It is suitable for i56A indoor station, which is easy to install and save space.",
+      "features": [],
+      "image": "/assets/fanvil/6b6dcbb9c10c3e.png",
+      "gallery": [
+        "/assets/fanvil/a688a270ff2707.png",
+        "/assets/fanvil/51709300d2c3fe.png",
+        "/assets/fanvil/2e94335d75a8b5.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "DS105 Desktop Swivel Bracket",
+      "slug": "ds105-desktop-swivel-bracket",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20241121/9229.html",
+      "description": "DS105 is a bracket accessory kit (optional) designed for desktop installation of indoor stations. It is compatible with Fanvil i506W, i507W, and i57A models, offering easy installation and a stylish appearance.",
+      "features": [
+        "DS105 is a bracket accessory kit (optional) designed for desktop installation of indoor stations. It is compatible with Fanvil i506W, i507W, and i57A models, offering easy installation and a stylish appearance. Picture Model DS105",
+        "i506W & i507W & i57A"
+      ],
+      "image": "/assets/fanvil/1737a2022dc93d.png",
+      "gallery": [
+        "/assets/fanvil/c0cee00d975807.png",
+        "/assets/fanvil/74f67e5379f8e8.png",
+        "/assets/fanvil/59a8523415a25d.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "EC20 Elevator Controller",
+      "slug": "ec20-elevator-controller",
+      "category": "Security Accessories",
+      "categorySlug": "security-accessories",
+      "source": "https://fanvil.com/products/p5/access%20control/20260305/10248.html",
+      "description": "The EC20 is an elevator controller designed for apartments and office buildings. Featuring a modular architecture, it supports compatibility with major elevator brands, flexible expansion of controlled floors, and integration with building intercom, access control, and fire alarm systems. It can work with Fanvil door phones, indoor stations, and the FCMS platform to achieve floor access management and elevator control, providing reliable performance and efficient management for property managers, system integrators, and security service providers.",
+      "features": [],
+      "image": "/assets/fanvil/e3450a674ef7d3.png",
+      "gallery": [
+        "/assets/fanvil/37e416e9168acf.png",
+        "/assets/fanvil/60b06cef4ef940.png",
+        "/assets/fanvil/b88997e4719461.png"
+      ],
+      "categorySlugs": [
+        "security-accessories",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "EHS20 Adaptor",
+      "slug": "ehs20-adaptor",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20220402/7315.html",
+      "description": "Connect DECT base to Fanvil IP phones with EHS20 adaptor in order to achieve remote control and allow users to answer and end the calls by press the multi-function button on the headset.",
+      "features": [],
+      "image": "/assets/fanvil/f426fd9f78ecfa.png",
+      "gallery": [
+        "/assets/fanvil/a72fbab1bcefca.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "EM60 Color-screen Expansion Module",
+      "slug": "em60-color-screen-expansion-module",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20251125/9932.html",
+      "description": "Fanvil EM60 is a multifunctional color-screen expansion module that can be used as an accessory with the V65/V66/V66 Pro/V67 phones, helping busy users handle high-volume calls with ease. It features a 4.3-inch color display and supports 60 programmable keys, each equipped with a dual-color LED indicator. When connected to a compatible phone, it enables features such as speed dial, call transfer, call hold, and BLF status display, assisting in efficiently managing large call volumes and improving office productivity.",
+      "features": [],
+      "image": "/assets/fanvil/14d281c44129e1.png",
+      "gallery": [
+        "/assets/fanvil/1c649ff92df6e0.png",
+        "/assets/fanvil/74f22047ed2b57.png",
+        "/assets/fanvil/0ae896f7312ed3.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "EX101 & EX102 Flush Mounting Accessories",
+      "slug": "ex101-ex102-flush-mounting-accessories",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20220518/7898.html",
+      "description": "EX101 & EX102 is the optional flush mounted accessory package when the Fanvil i6 series door phones need to be flush mounted. It consists of a frame panel and a brick box, which is easy to be installed and save space.",
+      "features": [],
+      "image": "/assets/fanvil/1c281f28af2ac7.png",
+      "gallery": [
+        "/assets/fanvil/e83d0405af33b0.png",
+        "/assets/fanvil/e7ea3bd34630b8.png",
+        "/assets/fanvil/7df7c3809c7be1.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "EX103 Flush Mounting Accessories",
+      "slug": "ex103-flush-mounting-accessories",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20240613/8875.html",
+      "description": "The EX103 is a flush mounting accessory package (Optional) suitable for Fanvil i66 & i67 face recognition door phones. It is designed for embedded wall installation, ensuring convenient setup and efficient space utilization.",
+      "features": [],
+      "image": "/assets/fanvil/c626da9a545e37.png",
+      "gallery": [
+        "/assets/fanvil/bcd09044fadc0f.png",
+        "/assets/fanvil/c9e42df9faf43c.png",
+        "/assets/fanvil/477c824aefd826.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "EX31 Flush Mounting Accessories",
+      "slug": "ex31-flush-mounting-accessories",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20220402/7314.html",
+      "description": "The EX31 is a flush mounting accessory for Fanvil SIP Door Phone/Intercom devices. It consists of frame panel and brick box to fix our products better .",
+      "features": [],
+      "image": "/assets/fanvil/b54597bcd79c4f.png",
+      "gallery": [
+        "/assets/fanvil/d06cdfad1d1cbc.png",
+        "/assets/fanvil/a01a73ebe4fcae.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "EX611 Flush-mounted Bracket",
+      "slug": "ex611-flush-mounted-bracket",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20260807/10821.html",
+      "description": "EX611 is a flush-mounted accessory (optional accessory) designed for Fanvil intercom products that require flush-mounted installation. It is compatible with the Fanvil A11 & A11V series intercom products and?is?easy to install.",
+      "features": [
+        "EX611 is a flush-mounted accessory (optional accessory) designed for Fanvil intercom products that require flush-mounted installation. It is compatible with the Fanvil A11 & A11V series intercom products and?is?easy to install. Picture Model EX611 Applicable Models A11 & A11V Series Intercom",
+        "Wall-mounted Bracket: 93*93*36.5 mm",
+        "Black Sealing Ring: 100*100*4.7 mm",
+        "Wall-mounted Bracket: Galvanized Sheet",
+        "Black Sealing Ring: Silicone"
+      ],
+      "image": "/assets/fanvil/7f1d3fc2294880.png",
+      "gallery": [
+        "/assets/fanvil/ec8db4d233ed19.png",
+        "/assets/fanvil/855de28f171335.png",
+        "/assets/fanvil/98035cf0616bfc.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "EX612 Flush-mounted Bracket",
+      "slug": "ex612-flush-mounted-bracket",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20241113/9220.html",
+      "description": "EX612 is a flush-mounted accessory (optional accessory) designed for Fanvil intercom products that require flush-mounted installation. It is compatible with the Fanvil A12 & A12V series intercom products and is easy to install",
+      "features": [
+        "EX612 is a flush-mounted accessory (optional accessory) designed for Fanvil intercom products that require flush-mounted installation. It is compatible with the Fanvil A12 & A12V series intercom products and is easy to install Picture Model EX612 Applicable Models A12&A12V Series Intercom Dimension Flush-mounted Bracket: 193*108*25mm Cover Plate:205*120*3mm Material Galvanized Iron Working Temperature -40~70°C Package Dimensions 245*158*45mm Outer CTN Dimensions 336*250*265mm",
+        "Cover Plate：195 g Flush-mounted bracket：294 g"
+      ],
+      "image": "/assets/fanvil/b739ab8eebd218.png",
+      "gallery": [
+        "/assets/fanvil/70e7a81129baa7.png",
+        "/assets/fanvil/344ecb3f256ed4.png",
+        "/assets/fanvil/157aed72723c69.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "Fanvil A330/A330i Touch Screen Android Console IP Phone",
+      "slug": "fanvil-a330-a330i-touch-screen-android-console-ip-phone",
+      "category": "A Series Android Touch Screen IP Phone",
+      "categorySlug": "a-series-android-touch-screen-ip-phone",
+      "source": "https://fanvil.com/products/p1/a%20se/20260331/10302.html",
+      "description": "Fanvil A330&A330i is a professional communication terminal designed for large-scale organizational operations. Equipped with a 10.1-inch 1280×800 color touchscreen, it delivers MP3-quality audio enhanced by background noise reduction and supports full-duplex communication for seamless interactions.",
+      "features": [],
+      "image": "/assets/fanvil/cfe5ed15131ec4.png",
+      "gallery": [
+        "/assets/fanvil/903e776f526c69.png",
+        "/assets/fanvil/91f47bd11957fb.png",
+        "/assets/fanvil/137298087aedf3.png",
+        "/assets/fanvil/6637950a6a16f3.png",
+        "/assets/fanvil/0a6f036571e12c.png",
+        "/assets/fanvil/c6628bcdd0d07c.png"
+      ],
+      "categorySlugs": [
+        "a-series-android-touch-screen-ip-phone",
+        "sip-phones",
+        "console-ip-phone",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "Fanvil Link App",
+      "slug": "fanvil-link-app",
+      "category": "Service Platform",
+      "categorySlug": "service-platform",
+      "source": "https://fanvil.com/products/fdms/20241212/9314.html",
+      "description": "Fanvil Link is a cloud-based intercom app that provides features like remote door unlocking, real-time video intercom, and smart notifications, enabling you to easily monitor and manage the security and activity at your home's entrance from anywhere.",
+      "features": [],
+      "image": "/assets/fanvil/1423a1f78075bd.png",
+      "gallery": [
+        "/assets/fanvil/fc6c71ef0b6bd7.png",
+        "/assets/fanvil/9083f42012ede3.png",
+        "/assets/fanvil/e925be4b346bc9.png"
+      ],
+      "categorySlugs": [
+        "service-platform"
+      ]
+    },
+    {
+      "name": "FCMS(Fanvil Cloud Management System)",
+      "slug": "fcms-fanvil-cloud-management-system",
+      "category": "Service Platform",
+      "categorySlug": "service-platform",
+      "source": "https://fanvil.com/products/fdms/20241212/9315.html",
+      "description": "Fanvil Cloud Management System (including Smart Property Management Platform and Fanvil Link App) is a cloud-based smart management system designed to achieve efficient property management. It allows residents to remotely communicate with visitors, unlock doors, and use temporary passwords to enhance access control security and reliability.",
+      "features": [],
+      "image": "/assets/fanvil/087dcec3c986d8.png",
+      "gallery": [
+        "/assets/fanvil/cb272dc1f93cf6.png"
+      ],
+      "categorySlugs": [
+        "service-platform"
+      ]
+    },
+    {
+      "name": "FDMS(Fanvil Device Management System)",
+      "slug": "fdms-fanvil-device-management-system",
+      "category": "Service Platform",
+      "categorySlug": "service-platform",
+      "source": "https://fanvil.com/products/fdms/20220322/7307.html",
+      "description": "FDMS（Fanvil Device Management System）is a web-based, real-time, intelligent and unified tool to manage multiple Fanvil devices. Dealers/customers of Fanvil can realize the powerful functionalities of remote deployment, unified management, real-time analysis and high-efficiency monitoring of Fanvil devices via this platform.",
+      "features": [
+        "FDMS（Fanvil Device Management System）is a web-based, real-time, intelligent and unified tool to manage multiple Fanvil devices. Dealers/customers of Fanvil can realize the powerful functionalities of remote deployment, unified management, real-time analysis and high-efficiency monitoring of Fanvil devices via this platform. Application",
+        "- Installed on the server of control center for the remote control/upgrade/maintenance/configuration on the terminals, and man agement on access control card and record.",
+        "- Powered by mainstream Linux OS and deployed via Docker containerized architecture, it enables environment standardization and rapid delivery.",
+        "- Terminal Management, including online status check, auto provision, remote parameter modification, terminal reset and upgrade, batch upgrade and addition.",
+        "- Access Card Management, including card's addition, deletion, edition and distribution.",
+        "- Access Record Management, including synchronization, statistics, deletion and query.",
+        "- Account Management, including account addition and deletion , address management and sub account management.",
+        "How to get an FDMCS account?",
+        "1 Send us an email to support@fanvil.com, indicating:",
+        "Email address (Consider that the activation link corresponding to your FDMCS account will reach that email address):",
+        "2 The Fanvil engineer will carry out the account activation process and the activation link will automatically be sent to the indicated email.",
+        "3 When the user enters the activation link, will be redirected to the FDMCS platform to complete the activation process by defining their user credentials."
+      ],
+      "image": "/assets/fanvil/4b67ca7fde5a4d.png",
+      "gallery": [
+        "/assets/fanvil/e7d58fba80a730.png",
+        "/assets/fanvil/0ba7aacb5d4efb.png",
+        "/assets/fanvil/3b8db95500b1b5.png"
+      ],
+      "categorySlugs": [
+        "service-platform"
+      ]
+    },
+    {
+      "name": "FH-S01 SIP Ceiling Speaker",
+      "slug": "fh-s01-sip-ceiling-speaker",
+      "category": "SIP Speaker",
+      "categorySlug": "sip-speaker",
+      "source": "https://fanvil.com/products/p5/sip%20speaker/20240829/9080.html",
+      "description": "FH-S01 is a SIP ceiling speaker featuring paging, multicasting, broadcasting and talkback functionalities. It supports up to 10 multicast zones with prioritization. It delivers high-intelligibility performance with G.722&Opus codecs. Adopted standard SIP 2.0(RFC3261) and related RFC protocols, it has strong compatibility and scalability.",
+      "features": [],
+      "image": "/assets/fanvil/bcbbcc9e3accb6.png",
+      "gallery": [
+        "/assets/fanvil/a03efe716305fc.png",
+        "/assets/fanvil/5cf2cdf0d48206.png",
+        "/assets/fanvil/df8adbedde0ca9.png"
+      ],
+      "categorySlugs": [
+        "sip-speaker",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "FNCS(Fanvil Nurse Call System)",
+      "slug": "fncs-fanvil-nurse-call-system",
+      "category": "Service Platform",
+      "categorySlug": "service-platform",
+      "source": "https://fanvil.com/products/fdms/20250108/9393.html",
+      "description": "Fanvil Nurse Call System, utilizing IP and SIP protocol, is an ideal solution for nursing homes, clinics, and other similar facilities like assisted living centers. Designed to provide nurse call and emergency call solutions for caregivers, elders, and patients, the system stands out for its user-friendly design that ensures easy installation and convenient use. Moreover, it can be integrated with PA system and intercom system (with access control), increasing the overall flexibility of the system.",
+      "features": [],
+      "image": "/assets/fanvil/44376453f60c0e.png",
+      "gallery": [
+        "/assets/fanvil/7bb7d1df324c0d.png"
+      ],
+      "categorySlugs": [
+        "service-platform"
+      ]
+    },
+    {
+      "name": "GA10 SIP ATA Gateway",
+      "slug": "ga10-sip-ata-gateway",
+      "category": "FXS VoIP Gateway",
+      "categorySlug": "fxs-voip-gateway",
+      "source": "https://fanvil.com/products/medi/fx/20260814/10920.html",
+      "description": "GA10 is a SIP ATA gateway with an easy-to-use FXS port. It supports G.722 and Opus audio codec, 2 SIP lines, 3-way conference advanced VoIP functionalities. By migrating to IP voice with easy-to-install ATA, GA10 enables users to take advantage of VoIP on analog phones. It provides convenient, stable and cost-effective communication solutions for individual, enterprise and operator to realize the deployment of VoIP.",
+      "features": [],
+      "image": "/assets/fanvil/9a8ba7cd3bc1c9.png",
+      "gallery": [
+        "/assets/fanvil/0dbdd864ce9ab4.png",
+        "/assets/fanvil/68708041b60b01.png",
+        "/assets/fanvil/03f9f24d059914.png"
+      ],
+      "categorySlugs": [
+        "fxs-voip-gateway",
+        "media-gateway"
+      ]
+    },
+    {
+      "name": "GA100 Series FXO VoIP Gateway",
+      "slug": "ga100-series-fxo-voip-gateway",
+      "category": "FXO VoIP Gateway",
+      "categorySlug": "fxo-voip-gateway",
+      "source": "https://fanvil.com/products/medi/fxo%20voip%20gateway/20260814/10921.html",
+      "description": "Fanvil GA100 Series FXO VoIP Gateway converts analog telephone lines from carriers or enterprise PBX systems into SIP protocol, enabling seamless interconnection with IP-based softswitch platforms. It delivers a powerful, and stable VoIP solution for IP call centers and multi-branch enterprise communications.",
+      "features": [],
+      "image": "/assets/fanvil/448e08806d01c1.png",
+      "gallery": [
+        "/assets/fanvil/c21f4066c1a717.png",
+        "/assets/fanvil/e0c81e9fc97cd7.png",
+        "/assets/fanvil/c6efaa911eac56.png"
+      ],
+      "categorySlugs": [
+        "fxo-voip-gateway",
+        "media-gateway"
+      ]
+    },
+    {
+      "name": "GA100 Series FXS VoIP Gateway",
+      "slug": "ga100-series-fxs-voip-gateway",
+      "category": "FXS VoIP Gateway",
+      "categorySlug": "fxs-voip-gateway",
+      "source": "https://fanvil.com/products/medi/fx/20260814/10919.html",
+      "description": "The GA100 Series FXS VoIP Gateway enables seamless integration of traditional analog endpoints, such as telephones and fax machines, into SIP networks, ensuring a smooth upgrade from legacy voice systems to IP communications. By connecting to IP PBX platforms, the GA100 Series delivers a stable, reliable, and flexible VoIP access solution for IP call centers, multi-branch deployments, and enterprise communication networks.",
+      "features": [],
+      "image": "/assets/fanvil/8158ac28579811.png",
+      "gallery": [
+        "/assets/fanvil/144f0642af1b67.png",
+        "/assets/fanvil/c4f907f87992fa.png",
+        "/assets/fanvil/386cdc9adb3224.png"
+      ],
+      "categorySlugs": [
+        "fxs-voip-gateway",
+        "media-gateway"
+      ]
+    },
+    {
+      "name": "GA200 Series Digital VoIP Gateway",
+      "slug": "ga200-series-digital-voip-gateway",
+      "category": "Digital VoIP Gateway",
+      "categorySlug": "digital-voip-gateway",
+      "source": "https://fanvil.com/products/medi/dig/20260814/10923.html",
+      "description": "The Fanvil GA200 Series Digital VoIP Gateway has a standard 1U rack-mounted design and is built on a PowerPC + DSP hardware architecture. It is powered by an embedded Linux system. It facilitates the efficient interconnection of the PSTN, enterprise switches and IP networks / IP PBXs. Designed for high-capacity IP contact centres and multi-branch networking scenarios, the gateway delivers high-performance, stable and reliable VoIP communications at a low cost.",
+      "features": [],
+      "image": "/assets/fanvil/0dbb8a08388272.png",
+      "gallery": [
+        "/assets/fanvil/a4f3c0e745447d.png",
+        "/assets/fanvil/d4ee4df169551f.png",
+        "/assets/fanvil/6e3b430adb1b04.png"
+      ],
+      "categorySlugs": [
+        "digital-voip-gateway",
+        "media-gateway"
+      ]
+    },
+    {
+      "name": "H1 Hotel IP Phone",
+      "slug": "h1-hotel-ip-phone",
+      "category": "H Series Hotel IP Phone",
+      "categorySlug": "h-series-hotel-ip-phone",
+      "source": "https://fanvil.com/products/p1/h%20xiliejiudianhuaji/20230214/8366.html",
+      "description": "Fanvil H1 is a hotel IP phone with a cost-effective, multi-function, and elegant appearance. It is equipped with 8 programmable soft keys for the services hotline, meeting the application requirements of various hotel scenarios. In addition, H1 supports functions such as HD audio, 10/100Mbps network port, and integrated PoE, providing a high-quality user experience and reducing the cost of hotel deployment. It is more than a hotel phone and also can be applied in multiple scenarios, such as shopping malls, hospitals, and supermarkets.",
+      "features": [
+        "One-click experience, generate your own panel"
+      ],
+      "image": "/assets/fanvil/a10ce76ec8af04.png",
+      "gallery": [
+        "/assets/fanvil/b66568da9086c3.png",
+        "/assets/fanvil/1933637d24cbd2.png",
+        "/assets/fanvil/b62b148d53c596.png"
+      ],
+      "categorySlugs": [
+        "h-series-hotel-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "H1-2 Wire Hotel Phone",
+      "slug": "h1-2-wire-hotel-phone",
+      "category": "2-Wire IP Phone",
+      "categorySlug": "2-wire-ip-phone",
+      "source": "https://fanvil.com/products/2/2-wi/20240911/9098.html",
+      "description": "Fanvil H1-2 Wire Hotel Phone is an upgraded version of the original IP phone, featuring a brand-new power and network supply technology by using a 2-wire connection. This allows for complete reuse of old wiring, eliminating the need for costly rewiring. H1-2 Wire Hotel Phone is equipped with 8 programmable keys and supports HD voice and 2-Wire PoE power supply, meeting diverse hotel room scenarios. Its low-cost and rapid deployment enables hotel phone network upgrades, significantly enhancing operational efficiency and guest experience.",
+      "features": [],
+      "image": "/assets/fanvil/7191a39a9706da.png",
+      "gallery": [
+        "/assets/fanvil/330fc96c30d513.png",
+        "/assets/fanvil/723afcf56962c9.png",
+        "/assets/fanvil/ea3cfa8af40806.png"
+      ],
+      "categorySlugs": [
+        "2-wire-ip-phone",
+        "2-wire-products"
+      ]
+    },
+    {
+      "name": "H2U Compact IP Phone",
+      "slug": "h2u-compact-ip-phone",
+      "category": "H Series Hotel IP Phone",
+      "categorySlug": "h-series-hotel-ip-phone",
+      "source": "https://fanvil.com/products/p1/h%20xiliejiudianhuaji/20210921/5056.html",
+      "description": "Tiny and stylish, Fanvil H2U compact IP phone possesses brand new features including 2 SIP lines, 10 speed dial keys, 1 programmable DSS key and a HD speaker on handset. Supporting desktop and wall-mounted mode, PoE and power supply charging mode, Fanvil H2U is more than a hotel phone and also can be applied in multiple scenarios, such as school, hospital, supermarket and residence.",
+      "features": [],
+      "image": "/assets/fanvil/1353f7289950ee.png",
+      "gallery": [
+        "/assets/fanvil/d62b2e2ca52d8c.png",
+        "/assets/fanvil/4603f20eee9f82.png",
+        "/assets/fanvil/4e5d09608f455c.png"
+      ],
+      "categorySlugs": [
+        "h-series-hotel-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "H3W Wi-Fi IP Phone",
+      "slug": "h3w-wi-fi-ip-phone",
+      "category": "H Series Hotel IP Phone",
+      "categorySlug": "h-series-hotel-ip-phone",
+      "source": "https://fanvil.com/products/p1/h%20xiliejiudianhuaji/20210921/5058.html",
+      "description": "As a Wi-Fi IP phone with HD audio, Fanvil H3W can deliver you a smoother communication experience without cabling troubles. More than a hotel IP phone, it is also suitable for the supermarket, hospital, shopping mall, etc.",
+      "features": [
+        "As a Wi-Fi IP phone with HD audio, Fanvil H3W can deliver you a smoother communication experience without cabling troubles. More than a hotel IP phone, it is also suitable for the supermarket, hospital, shopping mall, etc. One-click experience, generate your own panel"
+      ],
+      "image": "/assets/fanvil/213d4691d4a797.png",
+      "gallery": [
+        "/assets/fanvil/8fea381b1b0421.png",
+        "/assets/fanvil/f765e40a7dc113.png",
+        "/assets/fanvil/876f56719a864c.png"
+      ],
+      "categorySlugs": [
+        "h-series-hotel-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "H4 Hotel IP Phone",
+      "slug": "h4-hotel-ip-phone",
+      "category": "H Series Hotel IP Phone",
+      "categorySlug": "h-series-hotel-ip-phone",
+      "source": "https://fanvil.com/products/p1/h%20xiliejiudianhuaji/20240808/8991.html",
+      "description": "Fanvil H4 is a cost-effective hotel IP phone with multiple functions and an elegant appearance. It is equipped with 5 programmable soft keys for the services hotline, catering to diverse hotel scenarios. Additionally, it features HD voice, 10/100Mbps Ethernet, and PoE, enhancing the overall user experience while reducing hotel deployment costs. Beyond hotel settings, the H4 is also suitable for use in shopping malls, hospitals, supermarkets, and other environments.",
+      "features": [],
+      "image": "/assets/fanvil/cdb3d60b52975d.png",
+      "gallery": [
+        "/assets/fanvil/41dbc52695b349.png",
+        "/assets/fanvil/5ccd230dec3c78.png",
+        "/assets/fanvil/49fd42daaf8c13.png"
+      ],
+      "categorySlugs": [
+        "h-series-hotel-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "H4W Wi-Fi IP Phone",
+      "slug": "h4w-wi-fi-ip-phone",
+      "category": "H Series Hotel IP Phone",
+      "categorySlug": "h-series-hotel-ip-phone",
+      "source": "https://fanvil.com/products/p1/h%20xiliejiudianhuaji/20240808/8992.html",
+      "description": "Fanvil H4W is a cost-effective hotel IP phone with multiple functions and an elegant appearance. It is equipped with 5 programmable soft keys for the services hotline, catering to diverse hotel scenarios. H4W has built-in 2.4GHz & 5GHz Wi-Fi (Wi-Fi 6), ensuring seamless connectivity. Additionally, it features HD voice, 10/100Mbps Ethernet, and PoE, enhancing the overall user experience while reducing hotel deployment costs. Beyond hotel settings, the H4W is also suitable for use in shopping malls, hospitals, supermarkets, and other environments.",
+      "features": [],
+      "image": "/assets/fanvil/808c2c99958ce2.png",
+      "gallery": [
+        "/assets/fanvil/faab7c63878378.png",
+        "/assets/fanvil/4a9fe126e600ed.png",
+        "/assets/fanvil/5b587f5543311d.png"
+      ],
+      "categorySlugs": [
+        "h-series-hotel-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "H501 Series Mini SIP Intercom",
+      "slug": "h501-series-mini-sip-intercom",
+      "category": "Audio/Video Intercom",
+      "categorySlug": "audio-video-intercom",
+      "source": "https://fanvil.com/products/p5/sip%20duijiang2/20250515/9644.html",
+      "description": "Fanvil H501 series is a compact and stylish embedded SIP intercom product designed for industry users. Combining a sleek design with excellent cost performance, the H501W features built-in Wi-Fi 6 and PoE support for flexible deployment. Designed for quick installation in standard 86-type wall boxes, it blends seamlessly with contemporary smart home interiors. Suitable for indoor use in hotels, residential buildings, villas, and similar settings, the series meets the dual needs of efficient communication and intelligent system integration.",
+      "features": [],
+      "image": "/assets/fanvil/0a445c054acd72.png",
+      "gallery": [
+        "/assets/fanvil/33aec238c518d3.png",
+        "/assets/fanvil/ece705a7884e92.png",
+        "/assets/fanvil/41aa0326754940.png"
+      ],
+      "categorySlugs": [
+        "audio-video-intercom",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "H5W Wi-Fi IP Phone",
+      "slug": "h5w-wi-fi-ip-phone",
+      "category": "H Series Hotel IP Phone",
+      "categorySlug": "h-series-hotel-ip-phone",
+      "source": "https://fanvil.com/products/p1/h%20xiliejiudianhuaji/20210921/5060.html",
+      "description": "As a Wi-Fi IP phone with HD audio, Fanvil H5W can deliver you a smoother communication experience with HD audio and no cabling troubles. Fanvil H5W supports H.264 video decoding to help owners to view the video image before opening the door. More than a hotel IP phone, it is also suitable for the supermarket, hospital, shopping mall, etc.",
+      "features": [],
+      "image": "/assets/fanvil/6567982780c51e.png",
+      "gallery": [
+        "/assets/fanvil/db5d4e36b620c7.png",
+        "/assets/fanvil/86e789e4d0a341.png",
+        "/assets/fanvil/2c3c11142044b0.png"
+      ],
+      "categorySlugs": [
+        "h-series-hotel-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "H601 Hotel IP Phone",
+      "slug": "h601-hotel-ip-phone",
+      "category": "H Series Hotel IP Phone",
+      "categorySlug": "h-series-hotel-ip-phone",
+      "source": "https://fanvil.com/products/p1/h%20xiliejiudianhuaji/20250528/9674.html",
+      "description": "Fanvil H601 is a compact, screenless hotel IP phone with two programmable keys and support for wideband codecs G.722 and Opus. Its space-saving design supports wall-mounted installation, making it ideal for flexible deployments in hotels, shopping malls, hospitals, and supermarkets, offering users a convenient and efficient experience.",
+      "features": [],
+      "image": "/assets/fanvil/ab1c8268c32c8a.png",
+      "gallery": [
+        "/assets/fanvil/79d6b9d96eeff7.png",
+        "/assets/fanvil/ed324370f1d5a9.png",
+        "/assets/fanvil/e84abe6194eb6c.png"
+      ],
+      "categorySlugs": [
+        "h-series-hotel-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "H601W Wi-Fi IP Phone",
+      "slug": "h601w-wi-fi-ip-phone",
+      "category": "H Series Hotel IP Phone",
+      "categorySlug": "h-series-hotel-ip-phone",
+      "source": "https://fanvil.com/products/p1/h%20xiliejiudianhuaji/20250528/9675.html",
+      "description": "Fanvil H601W is a compact Wi-Fi IP phone featuring two programmable keys and support wideband codecs G.722 and Opus. With built-in dual-band 2.4GHz/5GHz Wi-Fi and Wi-Fi 6 support, it ensures stable wireless connectivity while reducing network deployment costs. Ideal for hotels, shopping malls, hospitals, and supermarkets, it offers a convenient and efficient user experience.",
+      "features": [],
+      "image": "/assets/fanvil/b3c2572c0f4643.png",
+      "gallery": [
+        "/assets/fanvil/d7b877195bc84d.png",
+        "/assets/fanvil/edbfef3eab2750.png",
+        "/assets/fanvil/35b67a45871944.png"
+      ],
+      "categorySlugs": [
+        "h-series-hotel-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "H602 Hotel IP Phone",
+      "slug": "h602-hotel-ip-phone",
+      "category": "H Series Hotel IP Phone",
+      "categorySlug": "h-series-hotel-ip-phone",
+      "source": "https://fanvil.com/products/p1/h%20xiliejiudianhuaji/20250528/9676.html",
+      "description": "Fanvil H602 is a practical hotel IP phone with an elegant design. It is equipped with 6 programmable keys and supports wideband codecs G.722 and Opus, meeting the flexible deployment needs of various environments such as hotels, shopping malls, hospitals, and supermarkets, while providing users with a convenient and efficient experience.",
+      "features": [],
+      "image": "/assets/fanvil/6b58e12ed027ec.png",
+      "gallery": [
+        "/assets/fanvil/6aaad723eb8cab.png",
+        "/assets/fanvil/12c041664fd010.png",
+        "/assets/fanvil/ea0bf8e7ad44ce.png"
+      ],
+      "categorySlugs": [
+        "h-series-hotel-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "H602W Wi-Fi IP Phone",
+      "slug": "h602w-wi-fi-ip-phone",
+      "category": "H Series Hotel IP Phone",
+      "categorySlug": "h-series-hotel-ip-phone",
+      "source": "https://fanvil.com/products/p1/h%20xiliejiudianhuaji/20250528/9677.html",
+      "description": "Fanvil H602W is a practical hotel IP phone with six programmable keys and wideband codecs G.722 and Opus. It supports dual-band 2.4G & 5G Wi-Fi and Wi-Fi 6, offering stable connections and reducing network deployment costs. Ideal for hotels, malls, hospitals, and supermarkets, it ensures a convenient and efficient user experience.",
+      "features": [],
+      "image": "/assets/fanvil/b10fea672df150.png",
+      "gallery": [
+        "/assets/fanvil/429e95dfa8699c.png",
+        "/assets/fanvil/0067da8e68b586.png",
+        "/assets/fanvil/065f307c33b670.png"
+      ],
+      "categorySlugs": [
+        "h-series-hotel-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "H603W Wi-Fi IP Phone",
+      "slug": "h603w-wi-fi-ip-phone",
+      "category": "H Series Hotel IP Phone",
+      "categorySlug": "h-series-hotel-ip-phone",
+      "source": "https://fanvil.com/products/p1/h%20xiliejiudianhuaji/20241112/9211.html",
+      "description": "Fanvil H603W is a modern Wi-Fi IP phone with multiple functions and a graceful appearance. It features 6 programmable keys, HD voice and 2.4GHz / 5GHz Wi-Fi (Wi-Fi 6), ensuring stable communication with fast roaming. Its antimicrobial material prevents bacterial growth, protecting guest health. With a large-capacity battery, H603W offers long-lasting performance and provides superior experience.",
+      "features": [],
+      "image": "/assets/fanvil/a6a0c0e492a3f3.png",
+      "gallery": [
+        "/assets/fanvil/4cdfd4de07b526.png",
+        "/assets/fanvil/5edac0a3875143.png",
+        "/assets/fanvil/724b15f930eda7.png"
+      ],
+      "categorySlugs": [
+        "h-series-hotel-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "H6W Wi-Fi IP Phone",
+      "slug": "h6w-wi-fi-ip-phone",
+      "category": "H Series Hotel IP Phone",
+      "categorySlug": "h-series-hotel-ip-phone",
+      "source": "https://fanvil.com/products/p1/h%20xiliejiudianhuaji/20240808/8990.html",
+      "description": "Fanvil H6W is a cost-effective Wi-Fi IP phone with multiple functions and an elegant appearance. It is equipped with 5 programmable soft keys for the services hotline, catering to diverse hotel scenarios. H6W has built-in dual-band 2.4GHz & 5GHz Wi-Fi (Wi-Fi 6), ensuring seamless connectivity. Additionally, it features HD voice, 10/100Mbps Ethernet, and PoE, enhancing the overall user experience while reducing hotel deployment costs. Beyond hotel settings, the H6W is also suitable for use in shopping malls, hospitals, supermarkets, and other environments.",
+      "features": [],
+      "image": "/assets/fanvil/9df1ae3c0364d8.png",
+      "gallery": [
+        "/assets/fanvil/d08a01daf15711.png",
+        "/assets/fanvil/b1645bc07a1d52.png",
+        "/assets/fanvil/7e288f3ab7b8d3.png"
+      ],
+      "categorySlugs": [
+        "h-series-hotel-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "HT301-U/HT302-U USB Wired Headset",
+      "slug": "ht301-u-ht302-u-usb-wired-headset",
+      "category": "Headset",
+      "categorySlug": "headset",
+      "source": "https://fanvil.com/products/headset/20230309/8381.html",
+      "description": "Fanvil HT301-U/HT302-U is a USB wired headset which is specially designed for office and call center communication. With dual microphones, HT301-U/HT302-U supports ENC noise reduction technology, offering an immersive HD audio experience. Streamlined ergonomic design, soft leather ear cushions and ultra-lightweight provide all-day comfort for you to wear. You can choose the HT301-U mono headset or the HT302-U dual headset according to your preference, both of which support connecting to Fanvil IP phones with USB interfaces, third-party mainstream IP phones with USB interfaces, and PC devices.",
+      "features": [],
+      "image": "/assets/fanvil/b65d7b8a88a4b0.png",
+      "gallery": [
+        "/assets/fanvil/b218dd5f70c662.png",
+        "/assets/fanvil/528ab77afdb59b.png",
+        "/assets/fanvil/ec49455927e3a4.png"
+      ],
+      "categorySlugs": [
+        "headset"
+      ]
+    },
+    {
+      "name": "HT301/HT302 RJ9 Headset",
+      "slug": "ht301-ht302-rj9-headset",
+      "category": "Headset",
+      "categorySlug": "headset",
+      "source": "https://fanvil.com/products/headset/20230309/8382.html",
+      "description": "HT301/HT302 is a RJ9 headset which is specially designed for call center and office communication. HT301/HT302 supports passive noise reduction technology, offering an immersive HD audio experience. Streamlined ergonomic design, soft leather ear cushions and ultra-lightweight provide all-day comfort for you to wear. You can choose theHT301 mono headset or the HT302 dual headset according to your preference, both of which support connecting to Fanvil IP phones and third-party mainstream IP phones.",
+      "features": [],
+      "image": "/assets/fanvil/d4c6de00f4cc7d.png",
+      "gallery": [
+        "/assets/fanvil/9d6383f2dec9de.png",
+        "/assets/fanvil/db09fd10fdbc69.png",
+        "/assets/fanvil/52b99c152e2908.png"
+      ],
+      "categorySlugs": [
+        "headset"
+      ]
+    },
+    {
+      "name": "i10/i10D SIP mini Intercom",
+      "slug": "i10-i10d-sip-mini-intercom",
+      "category": "Audio/Video Intercom",
+      "categorySlug": "audio-video-intercom",
+      "source": "https://fanvil.com/products/p5/sip%20duijiang2/20210921/5026.html",
+      "description": "Including audio intercom i10 (1 button) /i10D (2 buttons), Fanvil i10 Series SIP mini intercom is small-size and elegant outsides, while more powerful and better-behaved insides. Integrating with access control, audio/ video intercom and broadcasting functions, Fanvil i10 series intercoms offer a high-quality communication solution for the users, help to achieve the long-distance control and enhance the environment security.",
+      "features": [],
+      "image": "/assets/fanvil/6bb469ebdc5e1c.png",
+      "gallery": [
+        "/assets/fanvil/9029e2e00b46f7.png",
+        "/assets/fanvil/bb5cfe30ea5e4d.png",
+        "/assets/fanvil/354d1c6d55a1bd.png"
+      ],
+      "categorySlugs": [
+        "audio-video-intercom",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i10S/i10SV/i10SD SIP Audio/Video Intercom",
+      "slug": "i10s-i10sv-i10sd-sip-audio-video-intercom",
+      "category": "Audio/Video Intercom",
+      "categorySlug": "audio-video-intercom",
+      "source": "https://fanvil.com/products/p5/sip%20duijiang2/20210921/5027.html",
+      "description": "Fanvil i10S/i10SV/i10SDis a mini SIP intercom, integrating access control, audio/video intercom and broadcasting functionalities. It supports wall mounting. With a dustproof, and waterproof design, it can be applied in many indoor scenarios and offer the best communication experience for users.",
+      "features": [],
+      "image": "/assets/fanvil/99ffe30d2b378c.png",
+      "gallery": [
+        "/assets/fanvil/25f26120ecfbcf.png",
+        "/assets/fanvil/cb840a296c4757.png",
+        "/assets/fanvil/c31e096944ff97.png"
+      ],
+      "categorySlugs": [
+        "audio-video-intercom",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i16S-02P/i16SV-02P SIP Audio/Video Intercom",
+      "slug": "i16s-02p-i16sv-02p-sip-audio-video-intercom",
+      "category": "Audio/Video Intercom",
+      "categorySlug": "audio-video-intercom",
+      "source": "https://fanvil.com/products/p5/sip%20duijiang2/20230414/8439.html",
+      "description": "Fanvil i16S-02P/i16SV-02P is a SIP intercom with exquisite appearance, integrating audio/video intercom and broadcasting functionalities. It has 2 shortcut buttons and supports wall mounting. With a dustproof, waterproof and anti-collision design rated at IP65 and IK10 protection grade, it can be applied in many indoor and outdoor scenarios and offer the best communication experience for users.",
+      "features": [],
+      "image": "/assets/fanvil/08730aa548a6e8.png",
+      "gallery": [
+        "/assets/fanvil/0b23f9629de489.png",
+        "/assets/fanvil/3e139230ad08b7.png",
+        "/assets/fanvil/816b2c9e2f4605.png"
+      ],
+      "categorySlugs": [
+        "audio-video-intercom",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i16S/i16SV SIP Audio/Video Intercom",
+      "slug": "i16s-i16sv-sip-audio-video-intercom",
+      "category": "Audio/Video Intercom",
+      "categorySlug": "audio-video-intercom",
+      "source": "https://fanvil.com/products/p5/sip%20duijiang2/20210921/5030.html",
+      "description": "Fanvil i16S/i16SV is a SIP intercom with exquisite appearance, integrating audio/video intercom and broadcasting functionalities. It supports wall mounting. With a dustproof, waterproof and anti-collision design rated at IP65 and IK10 protection grade, it can be applied in many indoor and outdoor scenarios and offer the best communication experience for users.",
+      "features": [],
+      "image": "/assets/fanvil/0be31218bde54c.png",
+      "gallery": [
+        "/assets/fanvil/330860597b5278.png",
+        "/assets/fanvil/cfb9354e163a6f.png",
+        "/assets/fanvil/8149e77d2501b8.png"
+      ],
+      "categorySlugs": [
+        "audio-video-intercom",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i501/i501W SIP Indoor Station",
+      "slug": "i501-i501w-sip-indoor-station",
+      "category": "Indoor Station",
+      "categorySlug": "indoor-station",
+      "source": "https://fanvil.com/products/p5/sipshineiji/20250610/9724.html",
+      "description": "The Fanvil i501/i501W SIP Indoor Station features a magnetic handset and one-touch remote unlocking for easy visitor access. With support for 2 SIP lines and a short-circuit input, it’s ideal for homes, offices, and hotels, as well as enables clear audio communication and reliable access control for a secure, smart, and convenient environment.",
+      "features": [],
+      "image": "/assets/fanvil/54cef01987347e.png",
+      "gallery": [
+        "/assets/fanvil/9e533e38e7fa46.png",
+        "/assets/fanvil/49deb0e6c65c60.png",
+        "/assets/fanvil/95f8958c8b8948.png"
+      ],
+      "categorySlugs": [
+        "indoor-station",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i503W SIP Indoor Station",
+      "slug": "i503w-sip-indoor-station",
+      "category": "Indoor Station",
+      "categorySlug": "indoor-station",
+      "source": "https://fanvil.com/products/p5/sipshineiji/20260319/10275.html",
+      "description": "The i503W SIP Indoor Station is a wire-free indoor station designed for retrofit and hard-to-wire projects. With a built-in rechargeable battery, Type-C interface, and plug-and-play setup, it enables fast installation and minimal wiring costs. Ideal for apartments, villas, and legacy buildings, the i503W delivers a flexible, reliable, and convenient intercom experience for modern living.",
+      "features": [],
+      "image": "/assets/fanvil/12799f0cff688d.png",
+      "gallery": [
+        "/assets/fanvil/a71120f81d9f19.png",
+        "/assets/fanvil/daa97e56dbb2df.png",
+        "/assets/fanvil/3ee7ff88cf5951.png"
+      ],
+      "categorySlugs": [
+        "indoor-station",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i504/i504W SIP Indoor Station",
+      "slug": "i504-i504w-sip-indoor-station",
+      "category": "Indoor Station",
+      "categorySlug": "indoor-station",
+      "source": "https://fanvil.com/products/p5/sipshineiji/20240423/8767.html",
+      "description": "The i504/i504W is a 7-inch touch screen indoor station, featuring a stylish design and intuitive UI. With a variety of expansion interfaces, it easily connects with security devices for features like two-way intercom, remote door opening, and alarms. Perfect for residential communities, villas, office buildings, and more, it delivers a safe and convenient living experience.",
+      "features": [],
+      "image": "/assets/fanvil/abec79aec1b777.png",
+      "gallery": [
+        "/assets/fanvil/0bd91d29cd847b.png",
+        "/assets/fanvil/151e8a73c9e4aa.png",
+        "/assets/fanvil/052ff724daf820.png"
+      ],
+      "categorySlugs": [
+        "indoor-station",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i505/i505W Android Indoor Station",
+      "slug": "i505-i505w-android-indoor-station",
+      "category": "Indoor Station",
+      "categorySlug": "indoor-station",
+      "source": "https://fanvil.com/products/p5/sipshineiji/20240423/8768.html",
+      "description": "The i505(i505W) is a 7-inch touch screen indoor station, featuring a stylish design and intuitive UI. Running on Android 9.0, it seamlessly integrates with third-party apps. With a variety of expansion interfaces, it easily connects with security devices for features like two-way intercom, remote door opening, and alarms. Perfect for residential communities, villas, office buildings, and more, it delivers a safe and convenient living experience.",
+      "features": [],
+      "image": "/assets/fanvil/81659dd64fb69e.png",
+      "gallery": [
+        "/assets/fanvil/2704bf1735f696.png",
+        "/assets/fanvil/7661e8bacea462.png",
+        "/assets/fanvil/86f55fe759353e.png"
+      ],
+      "categorySlugs": [
+        "indoor-station",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i506W SIP Indoor Station",
+      "slug": "i506w-sip-indoor-station",
+      "category": "Indoor Station",
+      "categorySlug": "indoor-station",
+      "source": "https://fanvil.com/products/p5/sipshineiji/20240423/8769.html",
+      "description": "The i506W is a 10.1-inch touch screen indoor station, featuring a stylish design and intuitive UI. With a variety of expansion interfaces, it easily connects with security devices for features like two-way intercom, remote door opening, and alarms. Perfect for residential communities, villas, office buildings, and more, it delivers a safe and convenient living experience.",
+      "features": [],
+      "image": "/assets/fanvil/1d4eda957582f5.png",
+      "gallery": [
+        "/assets/fanvil/fb166d66338a38.png",
+        "/assets/fanvil/48855a200851b8.png",
+        "/assets/fanvil/905e3dbcbd6a12.png"
+      ],
+      "categorySlugs": [
+        "indoor-station",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i507W Android Indoor Station",
+      "slug": "i507w-android-indoor-station",
+      "category": "Indoor Station",
+      "categorySlug": "indoor-station",
+      "source": "https://fanvil.com/products/p5/sipshineiji/20240423/8770.html",
+      "description": "The i507W is a 10.1-inch touch screen indoor station, featuring a stylish design and intuitive UI. Running on Android 9.0, it seamlessly integrates with third-party apps. With a variety of expansion interfaces, it easily connects with security devices for features like two-way intercom, remote door opening, and alarms. Perfect for residential communities, villas, office buildings, and more, it delivers a safe and convenient living experience.",
+      "features": [],
+      "image": "/assets/fanvil/0e1322f02f16da.png",
+      "gallery": [
+        "/assets/fanvil/6803486c14b731.png",
+        "/assets/fanvil/622b95d333ff5d.png",
+        "/assets/fanvil/7d59a4673f6fa8.png"
+      ],
+      "categorySlugs": [
+        "indoor-station",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i554/i554W SIP Indoor Station",
+      "slug": "i554-i554w-sip-indoor-station",
+      "category": "Indoor Station",
+      "categorySlug": "indoor-station",
+      "source": "https://fanvil.com/products/p5/sipshineiji/20260324/10285.html",
+      "description": "The i554 and i554W feature a 7-inch color touchscreen that blends a sleek, modern design with essential intercom functions. An intuitive interface allows users to manage calls, view visitors, and unlock doors effortlessly. Designed for easy installation and operation, they are the ideal choice for residential complexes, small businesses, and retrofit projects seeking a cost-effective smart upgrade.",
+      "features": [],
+      "image": "/assets/fanvil/3ced19695a3ccd.png",
+      "gallery": [
+        "/assets/fanvil/32a0156e4ca3d3.png",
+        "/assets/fanvil/3fd74edcec50ed.png",
+        "/assets/fanvil/fb5fa191d71de7.png"
+      ],
+      "categorySlugs": [
+        "indoor-station",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i556W SIP Indoor Station",
+      "slug": "i556w-sip-indoor-station",
+      "category": "Indoor Station",
+      "categorySlug": "indoor-station",
+      "source": "https://fanvil.com/products/p5/sipshineiji/20260930/11002.html",
+      "description": "The i556W features a 10.1-inch color touchscreen that blends a sleek, modern design with essential intercom functions. An intuitive interface allows users to manage calls, view visitors, and unlock doors effortlessly. Designed for easy installation and operation, it is the ideal choice for residential complexes, small businesses, and retrofit projects seeking a cost-effective smart upgrade.",
+      "features": [],
+      "image": "/assets/fanvil/f7a828343362be.png",
+      "gallery": [
+        "/assets/fanvil/8ec8370ffbaaee.png",
+        "/assets/fanvil/7811f1366aef54.png",
+        "/assets/fanvil/7ec6476fec2857.png"
+      ],
+      "categorySlugs": [
+        "indoor-station",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i55A SIP Indoor Station",
+      "slug": "i55a-sip-indoor-station",
+      "category": "Indoor Station",
+      "categorySlug": "indoor-station",
+      "source": "https://fanvil.com/products/p5/sipshineiji/20220809/8061.html",
+      "description": "Fanvil i55A indoor station features 7-inch color touch screen with an intuitive UI. Based on Android 9.0 operating system, it meets industry application customization needs and secondary development. Featuring powerful functionalities like remote door opening and real-time monitoring for security devices, i55A serves as a management assistant for communities, villas and office buildings.",
+      "features": [],
+      "image": "/assets/fanvil/fe10475cf975dd.png",
+      "gallery": [
+        "/assets/fanvil/164ab81d2419a7.png",
+        "/assets/fanvil/478049c12ced9c.png",
+        "/assets/fanvil/3b458931646dd6.png"
+      ],
+      "categorySlugs": [
+        "indoor-station",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i564W SIP Indoor Station",
+      "slug": "i564w-sip-indoor-station",
+      "category": "Indoor Station",
+      "categorySlug": "indoor-station",
+      "source": "https://fanvil.com/products/p5/sipshineiji/20260410/10345.html",
+      "description": "The i564W is a 7-inch color touchscreen indoor station that integrates professional video intercom and access control into a sleek, minimalist unit. A brand-new UI/UX combines with a tactile volume knob to provide intuitive interaction, while HD audio and one-touch family call work together to deliver instant, crystal-clear communication. By providing a secure, convenient, and smart living experience, it is ideal for mid-to-high-end residences, villas, and commercial buildings.",
+      "features": [],
+      "image": "/assets/fanvil/85ecf607a03490.png",
+      "gallery": [
+        "/assets/fanvil/1e056b1e4db15c.png",
+        "/assets/fanvil/c8e45e5bb7297b.png",
+        "/assets/fanvil/0c31a9bb3003bc.png"
+      ],
+      "categorySlugs": [
+        "indoor-station",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i566W SIP Indoor Station",
+      "slug": "i566w-sip-indoor-station",
+      "category": "Indoor Station",
+      "categorySlug": "indoor-station",
+      "source": "https://fanvil.com/products/p5/sipshineiji/20260930/11003.html",
+      "description": "The i566W is a 10.1-inch color touchscreen indoor station that integrates professional video intercom and access control into a sleek, minimalist unit. A brand-new UI/UX combines with a tactile volume knob to provide intuitive interaction, while HD audio and one-touch family call work together to deliver instant, crystal-clear communication. By providing a secure, convenient, and smart living experience, it is ideal for mid-to-high-end residences, villas, and commercial buildings.",
+      "features": [],
+      "image": "/assets/fanvil/2b0dbffa2dd1a4.png",
+      "gallery": [
+        "/assets/fanvil/4152360ad36087.png",
+        "/assets/fanvil/fde4b8b2084835.png",
+        "/assets/fanvil/606b203e586d9f.png"
+      ],
+      "categorySlugs": [
+        "indoor-station",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i57A SIP Indoor Station",
+      "slug": "i57a-sip-indoor-station",
+      "category": "Indoor Station",
+      "categorySlug": "indoor-station",
+      "source": "https://fanvil.com/products/p5/sipshineiji/20220809/8060.html",
+      "description": "Fanvil i57A indoor station features 10.1-inch color touch screen with an intuitive UI. Based on Android 9.0 operating system, it meets industry application customization needs and secondary development. Featuring powerful functionalities like remote door opening and real-time monitoring for security devices, i57A serves as a management assistant for communities, villas and office buildings.",
+      "features": [],
+      "image": "/assets/fanvil/fe27e46f6f13d9.png",
+      "gallery": [
+        "/assets/fanvil/01053ac6c32a15.png",
+        "/assets/fanvil/54eb099b22e864.png",
+        "/assets/fanvil/f77d6542957186.png"
+      ],
+      "categorySlugs": [
+        "indoor-station",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i60 Video Door Phone",
+      "slug": "i60-video-door-phone",
+      "category": "Door Phone",
+      "categorySlug": "door-phone",
+      "source": "https://fanvil.com/products/p5/i6%20series%20high-end%20video%20door%20phone/20241009/9142.html",
+      "description": "Fanvil i60 is a compact video door phone with a speed dial button and an IP65 rating for indoor and outdoor use. It supports various door-opening methods such as BLE, IC cards, remote DTMF and indoor switches for streamlined access management and is equipped with a 2 mega-pixel camera for audio and video communication. Compatible with SIP and ONVIF, it integrates with security systems and is ideal for villas, apartments, and communities.",
+      "features": [],
+      "image": "/assets/fanvil/9fc415b9f5e6e0.png",
+      "gallery": [
+        "/assets/fanvil/b66e5fabb186da.png",
+        "/assets/fanvil/8ab2dc3399ba00.png",
+        "/assets/fanvil/83e903c29d7972.png"
+      ],
+      "categorySlugs": [
+        "door-phone",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i60K Video Door Phone",
+      "slug": "i60k-video-door-phone",
+      "category": "Door Phone",
+      "categorySlug": "door-phone",
+      "source": "https://fanvil.com/products/p5/i6%20series%20high-end%20video%20door%20phone/20241009/9141.html",
+      "description": "Fanvil i60K is a video door phone with a speed-dial button, a numeric keypad, and an IP65 rating for indoor and outdoor use. It supports various door-opening methods such as password, BLE, IC cards, remote DTMF and indoor switches for streamlined access management and is equipped with a 2 mega-pixel camera for audio and video communication. Compatible with SIP and ONVIF, it integrates with security systems and is ideal for villas, apartments, and communities.",
+      "features": [],
+      "image": "/assets/fanvil/ddf24e3a3d43e6.png",
+      "gallery": [
+        "/assets/fanvil/cf023e9699bd02.png",
+        "/assets/fanvil/faddf3c031418e.png",
+        "/assets/fanvil/284485a5c48a46.png"
+      ],
+      "categorySlugs": [
+        "door-phone",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i61 Video Door Phone",
+      "slug": "i61-video-door-phone",
+      "category": "Door Phone",
+      "categorySlug": "door-phone",
+      "source": "https://fanvil.com/products/p5/i6%20series%20high-end%20video%20door%20phone/20220402/7318.html",
+      "description": "Based on SIP and ONVIF protocols, i61 is a video door phone that integrates powerful functionalities of access control, intercom, and security protection. Featuring an aluminum alloy design and single speed-dial touch button, i61 delivers a high-quality elegant appearance. With high protection level IP66 and IK07, it is waterproof, dustproof and anti-collision in most outdoor environments. i61 allows users to make audio/video calls via a speed-dial button and a 2 Mega-pixel camera and achieve access control by different modes. With rich input and output interfaces, i61 is easy to link with other security devices and customize into various solutions in apartments, commercial buildings, communities and industrial parks.",
+      "features": [],
+      "image": "/assets/fanvil/fe1982ad48d15d.png",
+      "gallery": [
+        "/assets/fanvil/0fc8bfb1e959c0.png",
+        "/assets/fanvil/5a7d8f3b3784e0.png",
+        "/assets/fanvil/fdea1e1a710640.png"
+      ],
+      "categorySlugs": [
+        "door-phone",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i62 Video Door Phone",
+      "slug": "i62-video-door-phone",
+      "category": "Door Phone",
+      "categorySlug": "door-phone",
+      "source": "https://fanvil.com/products/p5/i6%20series%20high-end%20video%20door%20phone/20220402/7320.html",
+      "description": "Based on SIP and ONVIF protocols, i62 is a video door phone that integrates powerful functionalities of access control, intercom, and security protection. Featuring an aluminum alloy design and single speed-dial button, i62 delivers a high-quality elegant appearance. With high protection level IP66 and IK07, it is waterproof, dustproof and anti-collision in most outdoor environments. i62 allows users to make audio/video calls via a speed-dial button and a 2 Mega-pixel camera and achieve access control by different modes. With rich input and output interfaces, i62 is easy to link with other security devices and customize into various solutions in apartments, commercial buildings, communities and industrial parks.",
+      "features": [],
+      "image": "/assets/fanvil/f20fe7bdca1117.png",
+      "gallery": [
+        "/assets/fanvil/0ada6a9827fc60.png",
+        "/assets/fanvil/a1505fa94d2352.png",
+        "/assets/fanvil/5c5b8224bc4538.png"
+      ],
+      "categorySlugs": [
+        "door-phone",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i63 Video Door Phone",
+      "slug": "i63-video-door-phone",
+      "category": "Door Phone",
+      "categorySlug": "door-phone",
+      "source": "https://fanvil.com/products/p5/i6%20series%20high-end%20video%20door%20phone/20220402/7319.html",
+      "description": "Based on SIP and ONVIF protocols, i63 is a video door phone that integrates powerful functionalities of access control, intercom, and security protection. Featuring an aluminum alloy design and 5 speed-dial buttons, i63 delivers a high-quality elegant appearance. With high protection level IP66 and IK07, it is waterproof, dustproof and anti-collision in most outdoor environments. i63 allows users to make audio/video calls via a speed-dial button and a 2 Mega-pixel camera and achieve access control by different modes. With rich input and output interfaces, i63 is easy to link with other security devices and customize into various solutions in apartments, commercial buildings, communities and industrial parks.",
+      "features": [],
+      "image": "/assets/fanvil/b1f5c0f52863df.png",
+      "gallery": [
+        "/assets/fanvil/ce9f90a8902c75.png",
+        "/assets/fanvil/35c885839e8d5b.png",
+        "/assets/fanvil/952cb20d59648e.png"
+      ],
+      "categorySlugs": [
+        "door-phone",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i64 Video Door Phone",
+      "slug": "i64-video-door-phone",
+      "category": "Door Phone",
+      "categorySlug": "door-phone",
+      "source": "https://fanvil.com/products/p5/i6%20series%20high-end%20video%20door%20phone/20220402/7321.html",
+      "description": "Based on SIP and ONVIF protocols, i64 is a video door phone that integrates powerful functionalities of access control, intercom, and security protection. Featuring an aluminum alloy design and a lighting numeric keypad, i64 delivers a high-quality elegant appearance. With high protection level IP66 and IK07, it is waterproof, dustproof and anti-collision in most outdoor environments. i64 allows users to make audio/video calls via a speed-dial button and a 2 Mega-pixel camera and achieve access control by different modes. With rich input and output interfaces, i64 is easy to link with other security devices and customize into various solutions in apartments, commercial buildings, communities and industrial parks.",
+      "features": [],
+      "image": "/assets/fanvil/a1d67020155ac1.png",
+      "gallery": [
+        "/assets/fanvil/56b82f87521703.png",
+        "/assets/fanvil/29404d8399d3fe.png",
+        "/assets/fanvil/9a9d3efa16b6d9.png"
+      ],
+      "categorySlugs": [
+        "door-phone",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i66 Face Recognition Door Phone",
+      "slug": "i66-face-recognition-door-phone",
+      "category": "Door Phone",
+      "categorySlug": "door-phone",
+      "source": "https://fanvil.com/products/p5/i6%20series%20high-end%20video%20door%20phone/20240423/8771.html",
+      "description": "The i66 face recognition door phone is equipped with a 4-inch IPS color screen and incorporates high-precision face recognition technology. It features anti-spoofing liveness detection for images, videos, and masks, maximizing community security. Additionally, it supports audio and video communication with IP phones, indoor stations, or via a mobile app. With multiple door opening methods, it is widely applicable in community, apartment, and office building scenarios.",
+      "features": [],
+      "image": "/assets/fanvil/e878f52f49f0fd.png",
+      "gallery": [
+        "/assets/fanvil/20f45abe75417f.png",
+        "/assets/fanvil/e909c11cf505c6.png",
+        "/assets/fanvil/32144876c91d69.png"
+      ],
+      "categorySlugs": [
+        "door-phone",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i67 Face Recognition Door Phone",
+      "slug": "i67-face-recognition-door-phone",
+      "category": "Door Phone",
+      "categorySlug": "door-phone",
+      "source": "https://fanvil.com/products/p5/i6%20series%20high-end%20video%20door%20phone/20240423/8772.html",
+      "description": "The i67 face recognition door phone is equipped with a 7-inch IPS touch screen and incorporates high-precision face recognition technology. It features anti-spoofing liveness detection for images, videos, and masks, maximizing community security. Additionally, it supports audio and video communication with IP phones, indoor stations, or via a mobile app. With multiple door opening methods, it is widely applicable in community, apartment, and office building scenarios.",
+      "features": [],
+      "image": "/assets/fanvil/c2653e6a7ae0ef.png",
+      "gallery": [
+        "/assets/fanvil/f51e31e0facfc9.png",
+        "/assets/fanvil/cfb0ea25a28010.png",
+        "/assets/fanvil/0b34b04ac81b4f.png"
+      ],
+      "categorySlugs": [
+        "door-phone",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "i68 Face Recognition Door Phone",
+      "slug": "i68-face-recognition-door-phone",
+      "category": "Door Phone",
+      "categorySlug": "door-phone",
+      "source": "https://fanvil.com/products/p5/i6%20series%20high-end%20video%20door%20phone/20250121/9427.html",
+      "description": "Fanvil i68 Face Recognition Door Phone supports two-way audio and video calls with mobile apps, indoor stations, IP phones, and more. Featuring an 8-inch IPS touch screen, advanced high-precision face recognition and noise reduction technology, it delivers an exceptional audio and video experience. Additionally, it features anti-spoofing liveness detection for images, videos, and masks, enhancing community security. With multiple access methods, it is widely applicable in community, apartment, and office building scenarios.",
+      "features": [],
+      "image": "/assets/fanvil/77041e77c277d4.png",
+      "gallery": [
+        "/assets/fanvil/1418a034afe727.png",
+        "/assets/fanvil/6fd7d4b51fff6b.png",
+        "/assets/fanvil/d9126f19008cc5.png"
+      ],
+      "categorySlugs": [
+        "door-phone",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "KT10&KT20 Wireless Buttons",
+      "slug": "kt10-kt20-wireless-buttons",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20231018/8607.html",
+      "description": "The KT10 and KT20 are rebound-type kinetic energy wireless buttons. They utilize patented micro-energy harvesting technology, requiring no battery, and are exceptionally compact in size. These wireless buttons can be paired with Fanvil Y501&Y501-Y series and X305 Big Button IP Phone for equipment control.",
+      "features": [],
+      "image": "/assets/fanvil/868fed3f39aed7.png",
+      "gallery": [
+        "/assets/fanvil/ee8570170b1b7e.png",
+        "/assets/fanvil/ccb8868e0815b1.png",
+        "/assets/fanvil/ee3fe5e1388e64.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "KT30 Wireless Button",
+      "slug": "kt30-wireless-button",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20231228/8672.html",
+      "description": "Fanvil KT30 is a wireless emergency button designed for wall installation, primarily intended for use in places such as bathrooms. It utilizes advanced 433MHz wireless frequency technology to ensure reliable signal transmission, providing users with immediate assistance in emergency situations.",
+      "features": [],
+      "image": "/assets/fanvil/180c42d0f12352.png",
+      "gallery": [
+        "/assets/fanvil/19c4517f64e91d.png",
+        "/assets/fanvil/886af1753cce85.png",
+        "/assets/fanvil/e9cfa5c3e960f7.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "KT31 Emergency Button",
+      "slug": "kt31-emergency-button",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20240904/9096.html",
+      "description": "Fanvil KT31 is a wall-mounted emergency button, which is mainly used in places such as bathrooms to provide immediate help to users in emergency situations. This button allows users to signal help easily and quickly.",
+      "features": [],
+      "image": "/assets/fanvil/816018f3034163.png",
+      "gallery": [
+        "/assets/fanvil/ee7820584d6e06.png",
+        "/assets/fanvil/b8d475b6f89220.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "PA2-KIT Accessory Package",
+      "slug": "pa2-kit-accessory-package",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20220402/7311.html",
+      "description": "PA2-KIT is an accessory package for FANVIL SIP Intercom/Paging Gateway PA2. It includes IP camera module, speaker module, microphone module and button module. You can quickly build high quality audio/video intercom equipment by PA2-KIT, eliminating the components selection, matching test and reliability test cumbersome process.",
+      "features": [],
+      "image": "/assets/fanvil/d074ed05ea99ce.png",
+      "gallery": [
+        "/assets/fanvil/32ddbe65c47bf7.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "PA2S SIP Paging Gateway",
+      "slug": "pa2s-sip-paging-gateway",
+      "category": "Audio/Video Gateway & Paging",
+      "categorySlug": "audio-video-gateway-paging",
+      "source": "https://fanvil.com/products/p5/wulianwangwangguan_1/20210921/5035.html",
+      "description": "Fanvil PA2S is a SIP paging gateway that uses the standard IP/RTP/RTSP protocol for media streaming. It sets a variety of functional interfaces in one: broadcast, recording, intercom, security. Through the connection of the external devices to achieve audio and video intercom, broadcast, security trigger and other practical functions, Fanvil PA2S can apply to multiple scenarios to deploy the equipment. The size of the device is small, which is suitable for DIY applications of various integrated solutions.",
+      "features": [],
+      "image": "/assets/fanvil/276875a32aeb80.png",
+      "gallery": [
+        "/assets/fanvil/623c7af9a36336.png",
+        "/assets/fanvil/b82e4a83f3d44e.png",
+        "/assets/fanvil/90153a64da1a4f.png"
+      ],
+      "categorySlugs": [
+        "audio-video-gateway-paging",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "PA3 SIP Paging Gateway",
+      "slug": "pa3-sip-paging-gateway",
+      "category": "Audio/Video Gateway & Paging",
+      "categorySlug": "audio-video-gateway-paging",
+      "source": "https://fanvil.com/products/p5/wulianwangwangguan_1/20210921/5036.html",
+      "description": "The design of Fanvil PA3 fits to every internal installation, especially for public broadcasting. With HD audio and function-rich interfaces, Fanvil PA3 can be used for real-time & fix-time MP3 broadcasting, and one-touch intercom when connecting to the external devices. Fanvil PA3 is your perfect choice to DIY the integrated broadcasting solution for the campus, shopping mall, railway station, building, etc.",
+      "features": [],
+      "image": "/assets/fanvil/7d0882ddd807ef.png",
+      "gallery": [
+        "/assets/fanvil/b674fd9b61ed84.png",
+        "/assets/fanvil/c73a58659cab3e.png",
+        "/assets/fanvil/fae25081f7bf8e.png"
+      ],
+      "categorySlugs": [
+        "audio-video-gateway-paging",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "PN1 2-Wire Converter",
+      "slug": "pn1-2-wire-converter",
+      "category": "2-Wire Converter",
+      "categorySlug": "2-wire-converter",
+      "source": "https://fanvil.com/products/2/2-wire/20240613/8880.html",
+      "description": "Fanvil PN1 is a 2-wire converter featuring a unique design that facilitates the reuse of existing wires. It requires no cumbersome installation or wiring, simply plug it in and it's ready to use. This not only saves installation time but also significantly reduces overall wiring costs. This innovative feature makes PN1 an ideal choice for quick and efficient deployment in existing infrastructure, providing users with a more convenient and cost-effective experience.",
+      "features": [],
+      "image": "/assets/fanvil/c5ea0a6d3c299d.png",
+      "gallery": [
+        "/assets/fanvil/e3ce272c34add2.png",
+        "/assets/fanvil/9680144a5afd2f.png",
+        "/assets/fanvil/31897b3fd121f6.png"
+      ],
+      "categorySlugs": [
+        "2-wire-converter",
+        "2-wire-products"
+      ]
+    },
+    {
+      "name": "PN24 2-Wire PoE Switch",
+      "slug": "pn24-2-wire-poe-switch",
+      "category": "2-Wire PoE Switch",
+      "categorySlug": "2-wire-poe-switch",
+      "source": "https://fanvil.com/products/2/2-wir/20240613/8882.html",
+      "description": "Fanvil PN24 is a 2-wire PoE switch featuring a unique design that facilitates the reuse of existing wires. It requires no cumbersome installation or wiring, simply plug it in and it's ready to use. This not only saves installation time but also significantly reduces overall wiring costs. This innovative feature makes PN24 an ideal choice for quick and efficient deployment in existing infrastructure, providing users with a more convenient and cost-effective experience.",
+      "features": [],
+      "image": "/assets/fanvil/4fe9347762896a.png",
+      "gallery": [
+        "/assets/fanvil/314dd7c1e7dfd4.png",
+        "/assets/fanvil/343517788bf4fe.png",
+        "/assets/fanvil/6b6ddbe46fb332.png"
+      ],
+      "categorySlugs": [
+        "2-wire-poe-switch",
+        "2-wire-products"
+      ]
+    },
+    {
+      "name": "PN8 2-Wire PoE Switch",
+      "slug": "pn8-2-wire-poe-switch",
+      "category": "2-Wire PoE Switch",
+      "categorySlug": "2-wire-poe-switch",
+      "source": "https://fanvil.com/products/2/2-wir/20240613/8881.html",
+      "description": "Fanvil PN8 is a 2-wire PoE switch featuring a unique design that facilitates the reuse of existing wires. It requires no cumbersome installation or wiring, simply plug it in and it's ready to use. This not only saves installation time but also significantly reduces overall wiring costs. This innovative feature makes PN8 an ideal choice for quick and efficient deployment in existing infrastructure, providing users with a more convenient and cost-effective experience.",
+      "features": [],
+      "image": "/assets/fanvil/07f07dde88f6c7.png",
+      "gallery": [
+        "/assets/fanvil/caca052e16949f.png",
+        "/assets/fanvil/00f6135915b6b9.png",
+        "/assets/fanvil/a5d8ecff2e4b19.png"
+      ],
+      "categorySlugs": [
+        "2-wire-poe-switch",
+        "2-wire-products"
+      ]
+    },
+    {
+      "name": "RC01 Rain Cover",
+      "slug": "rc01-rain-cover",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20240619/8910.html",
+      "description": "Fanvil RC01 rain cover effectively withstands heavy rain, significantly improving the stability and lifespan of Fanvil video door phones (i61&i62&i63&i64). It's easy to install with no need for complex tools, providing users with a smoother experience.",
+      "features": [],
+      "image": "/assets/fanvil/0b3079fd3d8ab7.png",
+      "gallery": [
+        "/assets/fanvil/c5dd071646d92f.png",
+        "/assets/fanvil/beac06411ecd41.png",
+        "/assets/fanvil/49528aa74914bf.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "RC02 Rain Cover",
+      "slug": "rc02-rain-cover",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20240619/8911.html",
+      "description": "Fanvil RC02 rain cover effectively withstands heavy rain, significantly improving the stability and lifespan of Fanvil face recognition door phones (i66&i67). It's easy to install with no need for complex tools, providing users with a smoother experience.",
+      "features": [],
+      "image": "/assets/fanvil/b03ce1bc619061.png",
+      "gallery": [
+        "/assets/fanvil/b5418c898d65ad.png",
+        "/assets/fanvil/aa7eae5f379b2f.png",
+        "/assets/fanvil/c6286da70405dd.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "T03 Line Sequence Converter",
+      "slug": "t03-line-sequence-converter",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20250714/9795.html",
+      "description": "T03 Line Sequence Converter is plug-and-play and easy to deploy. Fanvil IP Phone can support 03 line sequence headset by this accessory,, greatly improving the adaptability and flexibility.",
+      "features": [
+        "T03 Line Sequence Converter is plug-and-play and easy to deploy. Fanvil IP Phone can support 03 line sequence headset by this accessory,, greatly improving the adaptability and flexibility. Picture Model T03",
+        "Packing bag dimensions"
+      ],
+      "image": "/assets/fanvil/dbfcd2c0cd5b52.png",
+      "gallery": [
+        "/assets/fanvil/685a20806d7d1c.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "V50G Basic Level IP Phone",
+      "slug": "v50g-basic-level-ip-phone",
+      "category": "V Series Business IP Phone",
+      "categorySlug": "v-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/v%20series%20ip%20phone/20251113/9908.html",
+      "description": "V50G is a stylish, high-performance entry-level IP phone with a 2.3-inch 132x64 pixel dot-matrix screen, support for 2 SIP lines and 6-way audio conference, support PoE power supply, and HD voice. It can meet the application scenarios of different enterprises, and provide users with excellent interaction and comfortable instant Internet communication experience.",
+      "features": [],
+      "image": "/assets/fanvil/612424d6216709.png",
+      "gallery": [
+        "/assets/fanvil/ef6344babd9765.png",
+        "/assets/fanvil/68354df90a2e44.png",
+        "/assets/fanvil/85d39bc1ff2540.png"
+      ],
+      "categorySlugs": [
+        "v-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "V50P Basic Level IP Phone",
+      "slug": "v50p-basic-level-ip-phone",
+      "category": "V Series Business IP Phone",
+      "categorySlug": "v-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/v%20series%20ip%20phone/20241231/9348.html",
+      "description": "Fanvil V50P is a stylish, high-performance basic-level IP phone with a 2.3-inch (132x64) dot-matrix screen. It supports 2 SIP lines, 6-way audio conference, PoE power supply, and HD voice, meeting the diverse needs of businesses, providing users with efficient and high-quality business communication experience.",
+      "features": [],
+      "image": "/assets/fanvil/63addd11b7f032.png",
+      "gallery": [
+        "/assets/fanvil/261f01b3b5a593.png",
+        "/assets/fanvil/c84b18a24aa10a.png",
+        "/assets/fanvil/08e315c83d1f0c.png"
+      ],
+      "categorySlugs": [
+        "v-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "V60G Basic Level IP Phone",
+      "slug": "v60g-basic-level-ip-phone",
+      "category": "V Series Business IP Phone",
+      "categorySlug": "v-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/v%20series%20ip%20phone/20251113/9901.html",
+      "description": "Fanvil V60G is a sleek and reliable basic-level IP phone. It features a 2.4-inch (320x240) color screen, supporting 4 SIP lines, HD voice, and 6-way audio conferencing, offering a clear and intuitive user experience to easily meet multi-party collaboration needs. Additionally, it supports PoE power supply for simplified installation and deployment, providing users with an efficient and high-quality business communication experience.",
+      "features": [],
+      "image": "/assets/fanvil/24ff2e19ef4e90.png",
+      "gallery": [
+        "/assets/fanvil/d126d73a84b1bd.png",
+        "/assets/fanvil/4b08141d937c14.png",
+        "/assets/fanvil/ce4b14eb65cde1.png"
+      ],
+      "categorySlugs": [
+        "v-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "V60P/V60W Basic Level IP Phone",
+      "slug": "v60p-v60w-basic-level-ip-phone",
+      "category": "V Series Business IP Phone",
+      "categorySlug": "v-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/v%20series%20ip%20phone/20241231/9349.html",
+      "description": "Fanvil V60P/V60W is a sleek and reliable basic-level IP phone. It features a 2.4-inch (320x240) color screen, supporting 4 SIP lines, HD voice, and 6-way audio conferencing, offering a clear and intuitive user experience to easily meet multi-party collaboration needs. Built-in 2.4G/5G Wi-Fi (Wi-Fi 6) and Bluetooth 5.4 (only V60W) enhance connectivity flexibility, providing users with an efficient and high-quality business communication experience.",
+      "features": [],
+      "image": "/assets/fanvil/d1b87e7931d44a.png",
+      "gallery": [
+        "/assets/fanvil/8e10aecf122dc4.png",
+        "/assets/fanvil/117e08d67be7ab.png",
+        "/assets/fanvil/b2b39fac7ac44f.png"
+      ],
+      "categorySlugs": [
+        "v-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "V61G Prime Business Phone",
+      "slug": "v61g-prime-business-phone",
+      "category": "V Series Business IP Phone",
+      "categorySlug": "v-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/v%20series%20ip%20phone/20240813/9013.html",
+      "description": "Fanvil V61G is a stylish and user-friendly business IP phone. It features a 2.4-inch (320x240) high-definition color screen, supports 4 SIP lines, and allows for a 6-way audio conference. With rich functions such as HD audio, dual Gigabit ports, the V61G is suitable for various business application scenarios, providing users with an excellent interactive experience and comfortable instant communication services.",
+      "features": [],
+      "image": "/assets/fanvil/c2ba33aeadeca5.png",
+      "gallery": [
+        "/assets/fanvil/07b65ae8072b6a.png",
+        "/assets/fanvil/b47768a45f1fac.png",
+        "/assets/fanvil/fab168772bbe7d.png"
+      ],
+      "categorySlugs": [
+        "v-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "V61W Prime Business Phone",
+      "slug": "v61w-prime-business-phone",
+      "category": "V Series Business IP Phone",
+      "categorySlug": "v-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/v%20series%20ip%20phone/20240813/9014.html",
+      "description": "Fanvil V61W is a stylish and user-friendly business IP phone. It features a 2.4-inch (320x240) high-definition color screen, supports 4 SIP lines, and allows for a 6-way audio conference. With rich functions such as HD audio, dual Gigabit ports, and built-in 2.4G/5G Wi-Fi(Wi-Fi 6) and Bluetooth 5.4, the V61W is suitable for various business application scenarios, providing users with an excellent interactive experience and comfortable instant communication services.",
+      "features": [],
+      "image": "/assets/fanvil/a369aec7666bab.png",
+      "gallery": [
+        "/assets/fanvil/d7a437e76cbe09.png",
+        "/assets/fanvil/5dfd18b8018b02.png",
+        "/assets/fanvil/1673e1f39c6b65.png"
+      ],
+      "categorySlugs": [
+        "v-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "V62 Pro Prime Business Phone",
+      "slug": "v62-pro-prime-business-phone",
+      "category": "V Series Business IP Phone",
+      "categorySlug": "v-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/v%20series%20ip%20phone/20241205/9271.html",
+      "description": "Fanvil V62 Pro is an essential business IP phone that features a HD color screen and an enriched Bluetooth handset with programmable keys for enhanced work productivity. The Bluetooth handsets are interchangeable across all V series Pro models and easy to locate if misplaced, ensuring superior convenience and functionality in office working. With 12 SIP lines, 6-way conferencing and dual Gigabit ports, V62 pro offers a high-performance communication experience tailored to modern business professionals.",
+      "features": [],
+      "image": "/assets/fanvil/9fc6fde73978bc.png",
+      "gallery": [
+        "/assets/fanvil/c38de30d353bd2.png",
+        "/assets/fanvil/90eb5ae72dcd57.png",
+        "/assets/fanvil/89a6363139fb12.png"
+      ],
+      "categorySlugs": [
+        "v-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "V62G Prime Business Phone",
+      "slug": "v62g-prime-business-phone",
+      "category": "V Series Business IP Phone",
+      "categorySlug": "v-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/v%20series%20ip%20phone/20240813/9015.html",
+      "description": "Fanvil V62G is a stylish and user-friendly business IP phone. It features a 2.8-inch (320x240) high-definition color screen, supports 12 SIP lines, and allows for a 6-way audio conference. With rich functions such as HD audio, dual Gigabit ports, the V62G is suitable for various business application scenarios, providing users with an excellent interactive experience and comfortable instant communication services.",
+      "features": [],
+      "image": "/assets/fanvil/e182e700eaf757.png",
+      "gallery": [
+        "/assets/fanvil/ff1eb01abbf7a8.png",
+        "/assets/fanvil/f9440c15c9e95b.png",
+        "/assets/fanvil/135cc809df4f5e.png"
+      ],
+      "categorySlugs": [
+        "v-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "V62W Prime Business Phone",
+      "slug": "v62w-prime-business-phone",
+      "category": "V Series Business IP Phone",
+      "categorySlug": "v-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/v%20series%20ip%20phone/20240813/9016.html",
+      "description": "Fanvil V62W is a stylish and user-friendly business IP phone. It features a 2.8-inch (320x240) high-definition color screen, supports 12 SIP lines, and allows for a 6-way audio conference. With rich functions such as HD audio, dual Gigabit ports, and built-in 2.4G/5G Wi-Fi(Wi-Fi 6) and Bluetooth 5.4, the V62W is suitable for various business application scenarios, providing users with an excellent interactive experience and comfortable instant communication services.",
+      "features": [],
+      "image": "/assets/fanvil/1ca567566107eb.png",
+      "gallery": [
+        "/assets/fanvil/96f3a30792e8e7.png",
+        "/assets/fanvil/097e47b78aa068.png",
+        "/assets/fanvil/2e9ba35243e11c.png"
+      ],
+      "categorySlugs": [
+        "v-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "V63 Prime Business Phone",
+      "slug": "v63-prime-business-phone",
+      "category": "V Series Business IP Phone",
+      "categorySlug": "v-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/v%20series%20ip%20phone/20230919/8545.html",
+      "description": "V63 is more than an IP phone but a delicate work of art, providing a smart and smooth business communication experience for enterprises. As the prime business phone featuring a 2.8-inch color screen, V63 is a perfect combination of elegant outside and powerful inside.",
+      "features": [],
+      "image": "/assets/fanvil/ab4ab7ffa6099c.png",
+      "gallery": [
+        "/assets/fanvil/2975847a8c20d5.png",
+        "/assets/fanvil/84ae52a4cab21c.png",
+        "/assets/fanvil/8f85b914faba31.png"
+      ],
+      "categorySlugs": [
+        "v-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "V64 Prime Business Phone",
+      "slug": "v64-prime-business-phone",
+      "category": "V Series Business IP Phone",
+      "categorySlug": "v-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/v%20series%20ip%20phone/20220321/7301.html",
+      "description": "V64 is more than an efficient telephone but a delicate work of art, providing a smart and smooth business communication experience for enterprises. As the prime business phone featuring a color LCD screen and built-in Bluetooth 4.2 and 2.4G/5G Wi-Fi, V64 is a perfect combination of elegant outside and powerful inside.",
+      "features": [],
+      "image": "/assets/fanvil/41341da10e0af1.png",
+      "gallery": [
+        "/assets/fanvil/1e475725f4b4ad.png",
+        "/assets/fanvil/733fe0a7232c78.png",
+        "/assets/fanvil/1704a81f1fd80e.png"
+      ],
+      "categorySlugs": [
+        "v-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "V65 Prime Business Phone",
+      "slug": "v65-prime-business-phone",
+      "category": "V Series Business IP Phone",
+      "categorySlug": "v-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/v%20series%20ip%20phone/20220321/7300.html",
+      "description": "V65 is more than an efficient telephone but a delicate work of art, providing a smart and smooth business communication experience for executives and managers. As the prime business phone featuring an adjustable screen and built-in Bluetooth 4.2 and 2.4G/5G Wi-Fi, V65 is a perfect combination of elegant outside and powerful inside.",
+      "features": [],
+      "image": "/assets/fanvil/5547b5ecbc33b1.png",
+      "gallery": [
+        "/assets/fanvil/687d0408ba91bc.png",
+        "/assets/fanvil/bf39e6854981f4.png",
+        "/assets/fanvil/502f7645f84e96.png"
+      ],
+      "categorySlugs": [
+        "v-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "V66 Prime Business Phone",
+      "slug": "v66-prime-business-phone",
+      "category": "V Series Business IP Phone",
+      "categorySlug": "v-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/v%20series%20ip%20phone/20241205/9270.html",
+      "description": "Fanvil V66 Prime Business Phone integrates audio and video communication with smart features, providing superior communication for high-end business users. V66 features a 7-inch rotatable IPS touchscreen while built-in 2.4G & 5G Wi-Fi (Wi-Fi 6) and Bluetooth 5.4, providing users with an excellent interactive experience and comfortable instant communication services.",
+      "features": [],
+      "image": "/assets/fanvil/345d767abd09ab.png",
+      "gallery": [
+        "/assets/fanvil/14f736ced5ad54.png",
+        "/assets/fanvil/5fc8947e9afdb8.png",
+        "/assets/fanvil/e7b005545d5b57.png"
+      ],
+      "categorySlugs": [
+        "v-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "V66 Pro Prime Business Phone",
+      "slug": "v66-pro-prime-business-phone",
+      "category": "V Series Business IP Phone",
+      "categorySlug": "v-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/v%20series%20ip%20phone/20241205/9269.html",
+      "description": "Fanvil V66 Pro Prime Business Phone integrates audio and video communication and is equipped with a programmable Bluetooth wireless handset, supporting auto-pairing and locating. Made with antimicrobial materials, the V66 Pro features a 7-inch rotatable IPS touch screen, built-in 2.4G/5G Wi-Fi (Wi-Fi 6), and Bluetooth 5.4, delivering superior communication for high-end business users.",
+      "features": [],
+      "image": "/assets/fanvil/5ed2332dcd804f.png",
+      "gallery": [
+        "/assets/fanvil/124ddf1e43dd63.png",
+        "/assets/fanvil/5110ab19726560.png",
+        "/assets/fanvil/04b1240885306e.png"
+      ],
+      "categorySlugs": [
+        "v-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "V67 Flagship Smart Video Phone",
+      "slug": "v67-flagship-smart-video-phone",
+      "category": "V Series Business IP Phone",
+      "categorySlug": "v-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/v%20series%20ip%20phone/20220321/7299.html",
+      "description": "V67 is more than an efficient telephone but also a delicate work of art, which provides a more intelligent and elegant office operation experience for executives, managers and teleworkers. With brand new design, V67 features an adjustable touch screen and a keypad with colorful light effect that improve the beauty and comfort of office desktop.",
+      "features": [],
+      "image": "/assets/fanvil/fed722028a0339.png",
+      "gallery": [
+        "/assets/fanvil/85bc2d498989db.png",
+        "/assets/fanvil/979bfa5a55f10f.png",
+        "/assets/fanvil/e01aae8689fc62.png"
+      ],
+      "categorySlugs": [
+        "v-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "VIK-01 Video Intercom Kit",
+      "slug": "vik-01-video-intercom-kit",
+      "category": "Kit",
+      "categorySlug": "kit",
+      "source": "https://fanvil.com/products/p5/kit1/20250326/9470.html",
+      "description": "Fanvil VIK-01 Video Intercom Kit integrates the i504W SIP Indoor Station, i60 Video Door Phone, and Fanvil Link App, ideal for villas and single-family homes. Users can make HD video calls and remotely unlock doors via the indoor unit or Fanvil Link App, with multiple unlocking options and 2.4G/5G Wi-Fi support. Achieve plug-and-play deployment with simple power and network connections.",
+      "features": [],
+      "image": "/assets/fanvil/98c64cf558d476.png",
+      "gallery": [
+        "/assets/fanvil/5210b4414a428f.png",
+        "/assets/fanvil/f8156d04fc4ed4.png",
+        "/assets/fanvil/ab61c7156b0866.png"
+      ],
+      "categorySlugs": [
+        "kit",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "VIK-03 Video Intercom Kit",
+      "slug": "vik-03-video-intercom-kit",
+      "category": "Kit",
+      "categorySlug": "kit",
+      "source": "https://fanvil.com/products/p5/kit1/20261008/11019.html",
+      "description": "Fanvil VIK-03 is a smart access control solution designed for modern homes, featuring a clean and intuitive new UI that blends naturally into contemporary interiors. Bringing together the i554 SIP Indoor Station, i60 Video Door Phone, and Fanvil Link App, VIK-03 connects the entrance, indoor station, and mobile devices in one integrated system, allowing users to see and speak with visitors remotely and stay informed at any time for a smarter home access experience.",
+      "features": [],
+      "image": "/assets/fanvil/a4c64c40e57d85.png",
+      "gallery": [
+        "/assets/fanvil/c2b0e22d750af2.png",
+        "/assets/fanvil/955ff114a19f2d.png",
+        "/assets/fanvil/3faef0383289c0.png"
+      ],
+      "categorySlugs": [
+        "kit",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "WB101 & WB102 Wall-mount Bracket",
+      "slug": "wb101-wb102-wall-mount-bracket",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20220402/7313.html",
+      "description": "WB101&WB102 is a wall bracket accessory package when the IP phone needs to be wall-mounted. It is suitable for a variety of Fanvil IP phones, which is easy to install and save space.",
+      "features": [],
+      "image": "/assets/fanvil/9a8018cdcf8e8b.png",
+      "gallery": [
+        "/assets/fanvil/fbf0c9ed36f9a1.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "WB107 Wall-mount Bracket",
+      "slug": "wb107-wall-mount-bracket",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20220511/7814.html",
+      "description": "WB107 is a wall bracket accessory package (not included with IP phone) when the IP phone needs to be wall-mounted. It is suitable for V series of Fanvil IP phone (V67/V66/V65/V64/V63/V62G/V62W/V61G/V61W), which is easy to install and save space.",
+      "features": [
+        "WB107 is a wall bracket accessory package (not included with IP phone) when the IP phone needs to be wall-mounted. It is suitable for V series of Fanvil IP phone (V67/V66/V65/V64/V63/V62G/V62W/V61G/V61W), which is easy to install and save space. Model WB107 Applicable models V50P/V60P/V60W/V61G/V61W/V62G/V62W/V62 Pro/",
+        "V63/V64/ V65/ V66/V66 Pro/V67"
+      ],
+      "image": "/assets/fanvil/6923ffcfdd7acc.png",
+      "gallery": [
+        "/assets/fanvil/43f3bbb47eba42.png",
+        "/assets/fanvil/d241649c2f86bf.png",
+        "/assets/fanvil/9909ad1cfbecf7.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "WB108 Wall-mount Bracket",
+      "slug": "wb108-wall-mount-bracket",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20221121/8281.html",
+      "description": "WB108 is a wall bracket accessory package when the IP phone needs to be wall-mounted. It is suitable for Fanvil X300 series IP phones and H1 hotel IP phone, which is easy to install and save space.",
+      "features": [],
+      "image": "/assets/fanvil/c3ad4304ba6d7a.png",
+      "gallery": [
+        "/assets/fanvil/adee3360850cd9.png",
+        "/assets/fanvil/d22146e51e9c27.png",
+        "/assets/fanvil/b5d55eea52904a.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "WB110 Wall-mount Bracket",
+      "slug": "wb110-wall-mount-bracket",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20240220/8697.html",
+      "description": "WB110 is a wall bracket accessory package (Optional) when the IP phone needs to be wall-mounted. It is suitable for X305 , which is easy to install and save space.",
+      "features": [],
+      "image": "/assets/fanvil/36cdb465285249.png",
+      "gallery": [
+        "/assets/fanvil/16091c461362a4.png",
+        "/assets/fanvil/4bae86557dfd9e.png",
+        "/assets/fanvil/91714911258583.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "WF20 USB Wi-Fi Dongle",
+      "slug": "wf20-usb-wi-fi-dongle",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20220402/7316.html",
+      "description": "WF20 USB Wi-Fi Dongle is a low-power, small form factor device that can be implemented within offices for connecting their IP phones to available wireless networks. Supported by a powerful transmission rate of 150 Mbps, this dynamic plug-and-play style USB device is able to quickly and reliably establish Wi-Fi connectivity so that users can optimally communicate, collaborate, access pertinent documents and resources and more.",
+      "features": [],
+      "image": "/assets/fanvil/04458ac45b1fcd.png",
+      "gallery": [
+        "/assets/fanvil/76d7f9fa528950.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "WM613 Universal Bracket",
+      "slug": "wm613-universal-bracket",
+      "category": "Accessories",
+      "categorySlug": "accessories",
+      "source": "https://fanvil.com/products/peijian/20241111/9196.html",
+      "description": "WM613 is a wall-mounted universal bracket accessory kit (optional accessory) designed for broadcast speakers that require wall installation. It is compatible with Fanvil A212/A212A/A212T broadcast speakers and is easy to install.",
+      "features": [
+        "WM613 is a wall-mounted universal bracket accessory kit (optional accessory) designed for broadcast speakers that require wall installation. It is compatible with Fanvil A212/A212A/A212T broadcast speakers and is easy to install. Picture Model WM613 Applicable Models A212/A212A/A212T Dimension 125*48*41mm Material Aluminum Package Dimensions 55*45*130mm Outer CTN Dimensions 300*245*280mm Number / Box 50 PCS"
+      ],
+      "image": "/assets/fanvil/ab37d167f01c3e.png",
+      "gallery": [
+        "/assets/fanvil/4cdbec18615802.png",
+        "/assets/fanvil/9f948df268508e.png",
+        "/assets/fanvil/12469dd294cee7.png"
+      ],
+      "categorySlugs": [
+        "accessories"
+      ]
+    },
+    {
+      "name": "X1S/X1SP Enterprise IP Phone",
+      "slug": "x1s-x1sp-enterprise-ip-phone",
+      "category": "X Series IP Phone/Call Center Phone",
+      "categorySlug": "x-series-ip-phone-call-center-phone",
+      "source": "https://fanvil.com/products/p1/x/20220413/7344.html",
+      "description": "Fanvil X1S/X1SP features a brand new elegant appearance with a clear backlight display and newly added line keys with LED light, providing easier operation access for the users. Having supported EHS wireless headset and improved HD audio with wideband codec G.722 and Opus make this phone an efficient business tool in office.",
+      "features": [],
+      "image": "/assets/fanvil/b8911f38e0fc39.png",
+      "gallery": [
+        "/assets/fanvil/c0f4baad6fe233.png",
+        "/assets/fanvil/a39d06446aa8f3.png",
+        "/assets/fanvil/645644180bd853.png"
+      ],
+      "categorySlugs": [
+        "x-series-ip-phone-call-center-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "X1SG Entry Level IP Phone",
+      "slug": "x1sg-entry-level-ip-phone",
+      "category": "X Series IP Phone/Call Center Phone",
+      "categorySlug": "x-series-ip-phone-call-center-phone",
+      "source": "https://fanvil.com/products/p1/x/20220411/7337.html",
+      "description": "X1SG is an entry-level IP Phone. With HD audio, 2.28-inch Dot-matrix screen, 2 SIP lines, local 3-way conference and other extended features like EHS headset, it provides a high-quality and convenient experience for users at an affordable price.",
+      "features": [],
+      "image": "/assets/fanvil/90f2232d4d79ed.png",
+      "gallery": [
+        "/assets/fanvil/b6df9b0d260d0e.png",
+        "/assets/fanvil/112d5a573f4200.png",
+        "/assets/fanvil/e7b3bbf9e11381.png"
+      ],
+      "categorySlugs": [
+        "x-series-ip-phone-call-center-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "X210 High-end Enterprise IP Phone",
+      "slug": "x210-high-end-enterprise-ip-phone",
+      "category": "X Series IP Phone/Call Center Phone",
+      "categorySlug": "x-series-ip-phone-call-center-phone",
+      "source": "https://fanvil.com/products/p1/x/20210921/5040.html",
+      "description": "X210 is a high-end enterprise IP phone for users who need to get access to flexible and advanced features to handle medium to high call volumes in their daily work. Featuring 10 DSS keys on 4.3\" main color display, up to 96 DSS keys (32 physical) on 2×3.5\" side color displays, X210 has up to 106 DSS keys in total to set for BLF, speed dial, group broadcasting function etc. It also comes with HD audio, built-in Bluetooth, Wi-Fi connectivity, EHS support, dual Gigabit, PoE, IP camera/SIP door phone integration, delivering vast productivity with these advanced features.",
+      "features": [],
+      "image": "/assets/fanvil/fbecadd6c6e641.png",
+      "gallery": [
+        "/assets/fanvil/322b2d8f7ec54a.png",
+        "/assets/fanvil/6eab20705123b4.png"
+      ],
+      "categorySlugs": [
+        "x-series-ip-phone-call-center-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "X210i Paging Console Phone",
+      "slug": "x210i-paging-console-phone",
+      "category": "Console IP Phone",
+      "categorySlug": "console-ip-phone",
+      "source": "https://fanvil.com/products/p5/keshixunhutaihuaji/20210921/5032.html",
+      "description": "X210i is a visualization paging console phone for industry customer. It is equipped with a gooseneck microphone and supports HD hands-free calling. With intelligent programmable DSS buttons, you can set up a one-click call function to improve communication efficiency. It is compatible with the standard SIP protocol and can be used as a monitoring center or host for office manager with functions such as make calls for external & internal phones, two-way intercom, monitoring, and broadcasting. The X210i improves the management efficiency and emergency response capabilities.",
+      "features": [],
+      "image": "/assets/fanvil/781697f4fe78b4.png",
+      "gallery": [
+        "/assets/fanvil/a4adb54760e36f.png",
+        "/assets/fanvil/ce01d40739a39d.png",
+        "/assets/fanvil/f6fccd5b68b3ca.png"
+      ],
+      "categorySlugs": [
+        "console-ip-phone",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "X2P Call Center Phone",
+      "slug": "x2p-call-center-phone",
+      "category": "X Series IP Phone/Call Center Phone",
+      "categorySlug": "x-series-ip-phone-call-center-phone",
+      "source": "https://fanvil.com/products/p1/x/20210921/5038.html",
+      "description": "The X2P is a special design call center IP phone which offers high Ratio and Professional Design, provides unique foot to answer the phone. The quite intentional choice of high-quality materials, combined with a generously large 2.8 inch 320x240 color LCD that guarantees both a smoother user experience and easier access to much more visual information at a glance. Dual 10/100 Mbps network ports with integrated PoE are ideal for extended network use. The X2P supports 2 lines and plus SRTP/ HTTPS/ TLS, VLAN and QoS. It includes RJ9 and 3.5mm port and EHS headset use and supervision, has been designed very specifically for improving the efficiency of call center service.",
+      "features": [],
+      "image": "/assets/fanvil/0dd7fdde42fe85.png",
+      "gallery": [
+        "/assets/fanvil/ef635b0b35780f.png",
+        "/assets/fanvil/0f24d8b8305da9.png",
+        "/assets/fanvil/41f8f38057e1ce.png"
+      ],
+      "categorySlugs": [
+        "x-series-ip-phone-call-center-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "X301/X301P Entry Level IP Phone",
+      "slug": "x301-x301p-entry-level-ip-phone",
+      "category": "X300 Series Business IP Phone",
+      "categorySlug": "x300-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/x300/20221115/8236.html",
+      "description": "X301/X301P is the cost-effective SIP phone with multi-function. It features a 2.3-inch 132x64 pixel dot-matrix display, supporting 2 SIP lines and 6-way audio conference to render a user-friendly experience. X301/X301P has rich functions such as HD audio, dual 10/100 Mbps network ports and integrated PoE(only X301P), providing an efficient and high-quality business communication experience for enterprises.",
+      "features": [],
+      "image": "/assets/fanvil/8e28b75dc26cf5.png",
+      "gallery": [
+        "/assets/fanvil/b17afe7f4e76a3.png",
+        "/assets/fanvil/b07d3db257a568.png",
+        "/assets/fanvil/d42d1458203336.png"
+      ],
+      "categorySlugs": [
+        "x300-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "X301G Entry Level IP Phone",
+      "slug": "x301g-entry-level-ip-phone",
+      "category": "X300 Series Business IP Phone",
+      "categorySlug": "x300-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/x300/20221115/8234.html",
+      "description": "X301G is an entry level Gigabit SIP phone with multi-function. It features a 2.3-inch 132x64 pixel dot-matrix display, supporting 2 SIP lines and 6-way audio conference to render a user-friendly experience. X301G has rich functions such as HD audio, dual 10/100/1000 Mbp network ports and integrated PoE, providing an efficient and high-quality business communication experience for enterprises.",
+      "features": [],
+      "image": "/assets/fanvil/88891f5d88428b.png",
+      "gallery": [
+        "/assets/fanvil/1b59da3bb8c262.png",
+        "/assets/fanvil/6fbe552dc633ae.png",
+        "/assets/fanvil/5654a756370531.png"
+      ],
+      "categorySlugs": [
+        "x300-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "X301W Entry Level IP Phone",
+      "slug": "x301w-entry-level-ip-phone",
+      "category": "X300 Series Business IP Phone",
+      "categorySlug": "x300-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/x300/20221115/8235.html",
+      "description": "X301W is the cost-effective Wi-Fi IP phone with multi-function. It features a 2.3-inch 132x64 pixel dot-matrix display, supporting 2 SIP lines and 6-way audio conference to render a user-friendly experience. X301W has rich functions such as HD audio and built-in 2.4GHz & 5GHz Wi-Fi, providing an efficient and high-quality business communication experience for enterprises.",
+      "features": [],
+      "image": "/assets/fanvil/298275c219b564.png",
+      "gallery": [
+        "/assets/fanvil/9245efff7018e8.png",
+        "/assets/fanvil/34e61efc202f3b.png",
+        "/assets/fanvil/224aa7ead74e75.png"
+      ],
+      "categorySlugs": [
+        "x300-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "X303-2 Wire IP Phone",
+      "slug": "x303-2-wire-ip-phone",
+      "category": "2-Wire IP Phone",
+      "categorySlug": "2-wire-ip-phone",
+      "source": "https://fanvil.com/products/2/2-wi/20240613/8883.html",
+      "description": "Fanvil X303-2 Wire IP Phone is an upgraded version of the original IP phone, featuring a brand-new power and network supply method using a 2-wire connection. This allows for complete reuse of old wiring while offering high-definition voice, a 2.4-inch color display, support for 4 SIP accounts, 2-wire power and network supply, multi-party conferencing, and other rich features. Additionally, it supports external EHS wireless headsets and other expansion functions, making it suitable for various enterprise application scenarios and providing an excellent user experience.",
+      "features": [],
+      "image": "/assets/fanvil/13c2616ee28859.png",
+      "gallery": [
+        "/assets/fanvil/4f7043ef5645f5.png",
+        "/assets/fanvil/1e93bfb290a750.png",
+        "/assets/fanvil/2b34b5610e5b31.png"
+      ],
+      "categorySlugs": [
+        "2-wire-ip-phone",
+        "2-wire-products"
+      ]
+    },
+    {
+      "name": "X303/X303P Enterprise IP Phone",
+      "slug": "x303-x303p-enterprise-ip-phone",
+      "category": "X300 Series Business IP Phone",
+      "categorySlug": "x300-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/x300/20221115/8231.html",
+      "description": "X303/X303P is the cost-effective color screen SIP phone with high performance specially for enterprise. It features a 2.4-inch 320x240 pixel color screen, supporting 4 SIP lines and 6-way audio conference to render a user-friendly experience. X303/X303P has rich functions such as HD audio, dual 10/100 Mbps network ports and integrated PoE (only X303P), providing an efficient and high-quality business communication experience for enterprises.",
+      "features": [],
+      "image": "/assets/fanvil/e4c56b9b37f75e.png",
+      "gallery": [
+        "/assets/fanvil/5d8cf6d2561ef3.png",
+        "/assets/fanvil/15a1b9c0667d8d.png",
+        "/assets/fanvil/dc09b025eed47e.png"
+      ],
+      "categorySlugs": [
+        "x300-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "X303G Enterprise IP Phone",
+      "slug": "x303g-enterprise-ip-phone",
+      "category": "X300 Series Business IP Phone",
+      "categorySlug": "x300-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/x300/20221115/8232.html",
+      "description": "X303G is an entry level Gigabit color screen SIP phone with high performance specially for enterprise. It features a 2.4-inch 320x240 pixel color screen, supporting 4 SIP lines and 6-way audio conference to render a user-friendly experience. X303G has rich functions such as HD audio, dual 10/100/1000 Mbps network ports and integrated PoE, providing an efficient and high-quality business communication experience for enterprises.",
+      "features": [],
+      "image": "/assets/fanvil/c99fe9996cbfd9.png",
+      "gallery": [
+        "/assets/fanvil/caabbfb07fb423.png",
+        "/assets/fanvil/e12ed42e4534e8.png",
+        "/assets/fanvil/ec2333f11e41df.png"
+      ],
+      "categorySlugs": [
+        "x300-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "X303W Enterprise IP Phone",
+      "slug": "x303w-enterprise-ip-phone",
+      "category": "X300 Series Business IP Phone",
+      "categorySlug": "x300-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/x300/20221115/8233.html",
+      "description": "X303W is the cost-effective color screen Wi-Fi IP phone with high performance specially for enterprise. It features a 2.4-inch 320x240 pixel color screen, supporting 4 SIP lines and 6-way audio conference to render a user-friendly experience. X303W has rich functions such as HD audio and built-in 2.4GHz & 5GHz Wi-Fi, providing an efficient and high-quality business communication experience for enterprises.",
+      "features": [],
+      "image": "/assets/fanvil/48e0ddb8f2b211.png",
+      "gallery": [
+        "/assets/fanvil/5c31a230b57ae3.png",
+        "/assets/fanvil/d683b295f4134e.png",
+        "/assets/fanvil/0c6ce90247b5ff.png"
+      ],
+      "categorySlugs": [
+        "x300-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "X305 Big Button IP Phone",
+      "slug": "x305-big-button-ip-phone",
+      "category": "X Series IP Phone/Call Center Phone",
+      "categorySlug": "x-series-ip-phone-call-center-phone",
+      "source": "https://fanvil.com/products/p1/x/20231122/8663.html",
+      "description": "Fanvil X305 is a big button IP phone designed for nursing homes, hospital, and other scenarios. It features a 3.5-inch color screen and big buttons, supporting 2 SIP lines and PoE power supply to offer user-friendly experience. X305 has built-in 2.4GHz & 5GHz Wi-Fi, and supports 433MHz wireless emergency buttons, providing an efficient and high-quality communication experience for seniors.",
+      "features": [
+        "Fanvil X305 is a big button IP phone designed for nursing homes, hospital, and other scenarios. It features a 3.5-inch color screen and big buttons, supporting 2 SIP lines and PoE power supply to offer user-friendly experience. X305 has built-in 2.4GHz & 5GHz Wi-Fi, and supports 433MHz wireless emergency buttons, providing an efficient and high-quality communication experience for seniors. One-click experience, generate your own panel"
+      ],
+      "image": "/assets/fanvil/474f1ede405590.png",
+      "gallery": [
+        "/assets/fanvil/92acc33a30ac22.png",
+        "/assets/fanvil/cb5f8707798887.png",
+        "/assets/fanvil/ba0537b130effe.png"
+      ],
+      "categorySlugs": [
+        "x-series-ip-phone-call-center-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "X306 Easy-to-use IP Phone",
+      "slug": "x306-easy-to-use-ip-phone",
+      "category": "X Series IP Phone/Call Center Phone",
+      "categorySlug": "x-series-ip-phone-call-center-phone",
+      "source": "https://fanvil.com/products/p1/x/20251210/9953.html",
+      "description": "The X306 is an easy-to-use IP phone designed for users who value clear visuals, convenient operation, and loud sound quality. It features a 3.5-inch HD color screen, number keys with Braille markings, and a striking red key for intuitive use. Equipped with dual-band Wi-Fi 6, Bluetooth 5.0, dual SIP lines, PoE power, high volume, and 5-meter long-distance sound pickup, it ensures stable and clear communication—whether for parents, noisy stores or offices, or as a reliable home backup phone.",
+      "features": [],
+      "image": "/assets/fanvil/2f194c804df4be.png",
+      "gallery": [
+        "/assets/fanvil/bf9d77cdada54a.png",
+        "/assets/fanvil/585c9946187930.png",
+        "/assets/fanvil/2868648744c562.png"
+      ],
+      "categorySlugs": [
+        "x-series-ip-phone-call-center-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "X3SG IP Phone",
+      "slug": "x3sg-ip-phone",
+      "category": "X Series IP Phone/Call Center Phone",
+      "categorySlug": "x-series-ip-phone-call-center-phone",
+      "source": "https://fanvil.com/products/p1/x/20220413/7339.html",
+      "description": "As the Gigabit IP phone with a 2.8-inch color display, Fanvil X3SG has better improvement on elegant appearance as well as functional performance than Fanvil X3G. Fanvil X3SG possesses G.722 and Opus to deliver the users a crystal-clear audio enjoyment. Newly added function keys, increased SIP lines and supported EHS headset also make it an efficient business tool in office.",
+      "features": [],
+      "image": "/assets/fanvil/50288e5121d7c7.png",
+      "gallery": [
+        "/assets/fanvil/5aeaa15b524dc5.png",
+        "/assets/fanvil/5a5c5599d6d1d6.png",
+        "/assets/fanvil/edb19b1aaf4a7c.png"
+      ],
+      "categorySlugs": [
+        "x-series-ip-phone-call-center-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "X3U Pro Entry Level IP Phone",
+      "slug": "x3u-pro-entry-level-ip-phone",
+      "category": "XU Series Business IP Phone",
+      "categorySlug": "xu-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/xu/20220425/7489.html",
+      "description": "X3U Pro is an entry-level color screen IP Phone. With HD audio, 2.8” main color display, 6 SIP lines, local 6-way conference call and other extended features like EHS headset, it provides the high-quality and convenient experience for users at an affordable price.",
+      "features": [],
+      "image": "/assets/fanvil/55886aaf22bf65.png",
+      "gallery": [
+        "/assets/fanvil/29c3176f061d5c.png",
+        "/assets/fanvil/b9d9b455de155b.png",
+        "/assets/fanvil/9e6f2081d7be08.png"
+      ],
+      "categorySlugs": [
+        "xu-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "X4U Enterprise IP Phone",
+      "slug": "x4u-enterprise-ip-phone",
+      "category": "XU Series Business IP Phone",
+      "categorySlug": "xu-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/xu/20210921/5046.html",
+      "description": "Fanvil X4U provides the direct access to instructions with two high-resolution 320x240 color displays, which is an ideal option for enterprises to improve the flexibility and have a greater productivity on daily work. Wideband codec of G.722 and Opus in this device delivers you an immersive HD audio experience in both high band and low band with the network.",
+      "features": [],
+      "image": "/assets/fanvil/177b42735639d4.png",
+      "gallery": [
+        "/assets/fanvil/3cfaadd002aa69.png",
+        "/assets/fanvil/360c94316a884a.png",
+        "/assets/fanvil/4cfc94f7136ec4.png"
+      ],
+      "categorySlugs": [
+        "xu-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "X5U High-end IP Phone",
+      "slug": "x5u-high-end-ip-phone",
+      "category": "XU Series Business IP Phone",
+      "categorySlug": "xu-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/xu/20210921/5048.html",
+      "description": "Featuring two color displays and newly added line keys with LED light, Fanvil X5U provides the direct access to instructions, aiming to offering greater flexibility, productivity, to exceed the different demands of businesses. Wideband codec of G.722 and Opus in this device delivers you an immersive HD audio experience in both high band and low band with the network.",
+      "features": [],
+      "image": "/assets/fanvil/9d8be97cbd9291.png",
+      "gallery": [
+        "/assets/fanvil/e5b8bf21a8ac62.png",
+        "/assets/fanvil/efb15111d04668.png",
+        "/assets/fanvil/c0b1b06c4d8897.png"
+      ],
+      "categorySlugs": [
+        "xu-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "X5U-R Special Red IP Phone",
+      "slug": "x5u-r-special-red-ip-phone",
+      "category": "XU Series Business IP Phone",
+      "categorySlug": "xu-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/xu/20210921/5047.html",
+      "description": "Special and well-marked, red Fanvil X5U-R can be recognized by the first sight clearly in the distance. It is designed to be used in special application scenarios where the devices need to be found easily in an emergency, such as fire stations, hospitals, government agencies, etc.",
+      "features": [],
+      "image": "/assets/fanvil/0e7d228e455b09.png",
+      "gallery": [
+        "/assets/fanvil/3bb1064fe2044d.png",
+        "/assets/fanvil/9965108ad43c52.png",
+        "/assets/fanvil/9c0d5b43e42958.png"
+      ],
+      "categorySlugs": [
+        "xu-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "X6U High-end IP Phone",
+      "slug": "x6u-high-end-ip-phone",
+      "category": "XU Series Business IP Phone",
+      "categorySlug": "xu-series-business-ip-phone",
+      "source": "https://fanvil.com/products/p1/xu/20210921/5049.html",
+      "description": "Featuring three color displays, newly added line keys with LED light and built-in Bluetooth, Fanvil X6U provides the direct access to instructions, aiming to offering greater flexibility, productivity, to exceed the different demands of businesses. Wideband codec of G.722 and Opus in this device delivers you an immersive HD audio experience in both high band and low band with the network.",
+      "features": [],
+      "image": "/assets/fanvil/e033e5c7e3dea0.png",
+      "gallery": [
+        "/assets/fanvil/717341785bcce8.png",
+        "/assets/fanvil/c9ee4c35a8aa45.png",
+        "/assets/fanvil/ec377e5867e2f6.png"
+      ],
+      "categorySlugs": [
+        "xu-series-business-ip-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "X7A Android IP Phone with Camera",
+      "slug": "x7a-android-ip-phone-with-camera",
+      "category": "X Series IP Phone/Call Center Phone",
+      "categorySlug": "x-series-ip-phone-call-center-phone",
+      "source": "https://fanvil.com/products/p1/x/20210921/5044.html",
+      "description": "As a high-end enterprise IP phone with Android 9.0 OS, Fanvil X7A provides a more intelligent and smoother touch operation experience for the users. 112 DSS keys on the 7-inch color touch screen, built-in Wi-Fi, built-in Bluetooth make daily communication smarter and simpler. Matching an optional USB camera Fanvil CM60, Fanvil X7A can deliver a superb audio and video for the group conference.",
+      "features": [],
+      "image": "/assets/fanvil/6de6f49cf61657.png",
+      "gallery": [
+        "/assets/fanvil/039523bf45cb9c.png",
+        "/assets/fanvil/a367d2a0cc7252.png",
+        "/assets/fanvil/ddcebe78006edc.png"
+      ],
+      "categorySlugs": [
+        "x-series-ip-phone-call-center-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "X7A Android Touch Screen IP Phone",
+      "slug": "x7a-android-touch-screen-ip-phone",
+      "category": "X Series IP Phone/Call Center Phone",
+      "categorySlug": "x-series-ip-phone-call-center-phone",
+      "source": "https://fanvil.com/products/p1/x/20210921/5043.html",
+      "description": "As a high-end enterprise IP phone with Android 9.0 OS, Fanvil X7A provides a more intelligent and smoother touch operation experience for the users. 112 DSS keys on the 7-inch color touch screen, built-in Wi-Fi, built-in Bluetooth make daily communication smarter and simpler. Matching an optional USB camera Fanvil CM60, Fanvil X7A can deliver a superb audio and video for the group conference.",
+      "features": [],
+      "image": "/assets/fanvil/9121f83a5b2b10.png",
+      "gallery": [
+        "/assets/fanvil/d6a7702b1e9a63.png",
+        "/assets/fanvil/488cc7cfd3bd55.png"
+      ],
+      "categorySlugs": [
+        "x-series-ip-phone-call-center-phone",
+        "sip-phones"
+      ]
+    },
+    {
+      "name": "Y501 Series SIP Healthcare Intercom",
+      "slug": "y501-series-sip-healthcare-intercom",
+      "category": "Audio/Video Intercom",
+      "categorySlug": "audio-video-intercom",
+      "source": "https://fanvil.com/products/p5/sip%20duijiang2/20230928/8574.html",
+      "description": "Fanvil Y501 series SIP healthcare intercoms are specially designed for home-based care, nursing house and other indoor application, realizing the emergency communication, security protection, broadcasting, etc. They feature HD audio, 2 SIP accounts, detachable DSS keys, IP54 waterproof and dustproof, and built-in 2.4G & 5G Wi-Fi(Y501W/Y501W-E). Y501 series provide different installation modes of standard 86 box embedded and wall mountable, bringing you a timely healthcare communication experience.",
+      "features": [],
+      "image": "/assets/fanvil/116e0ca157d1be.png",
+      "gallery": [
+        "/assets/fanvil/759137a6eea1e6.png",
+        "/assets/fanvil/cbf93384a25d38.png",
+        "/assets/fanvil/2f1b1be6e07a26.png"
+      ],
+      "categorySlugs": [
+        "audio-video-intercom",
+        "sip-security-industry-products"
+      ]
+    },
+    {
+      "name": "Y501-Y Series SIP Healthcare Intercom",
+      "slug": "y501-y-series-sip-healthcare-intercom",
+      "category": "Audio/Video Intercom",
+      "categorySlug": "audio-video-intercom",
+      "source": "https://fanvil.com/products/p5/sip%20duijiang2/20230928/8575.html",
+      "description": "Fanvil Y501-Y series SIP healthcare intercoms are specially designed for home-based care, nursing house and other indoor application, realizing the emergency communication, security protection, broadcasting, etc. They feature HD audio, 2 SIP accounts, detachable DSS keys, IP54 waterproof and dustproof, and built-in 2.4G & 5G Wi-Fi(Y501W-Y/Y501W-Y-E). Y501-Y series provide different installation modes of standard 86 box embedded and wall mountable, bringing you a timely healthcare communication experience.",
+      "features": [],
+      "image": "/assets/fanvil/2ec375348ed5a8.png",
+      "gallery": [
+        "/assets/fanvil/e6a1fbe78bb3d9.png",
+        "/assets/fanvil/df0250e79fa137.png",
+        "/assets/fanvil/f2b796d10838af.png"
+      ],
+      "categorySlugs": [
+        "audio-video-intercom",
+        "sip-security-industry-products"
+      ]
+    }
+  ],
+  "solutions": [
+    {
+      "url": "/solution/PortSIPSolution.html",
+      "title": "PortSIP Solution",
+      "slug": "portsip-solution",
+      "source": "https://fanvil.com/solution/PortSIPSolution.html",
+      "paragraphs": [],
+      "images": [
+        "/assets/fanvil/c2c374c752cbf6.png",
+        "/assets/fanvil/60626f9fd576cc.png",
+        "/assets/fanvil/d82bd90282ac67.png",
+        "/assets/fanvil/6c5890f97283d0.png"
+      ]
+    },
+    {
+      "url": "/solution/CXSolution.html",
+      "title": "3CX Solution",
+      "slug": "3cx-solution",
+      "source": "https://fanvil.com/solution/CXSolution.html",
+      "paragraphs": [],
+      "images": [
+        "/assets/fanvil/0fa7794cb91860.jpg",
+        "/assets/fanvil/7ecf9cfc2b92e9.jpg",
+        "/assets/fanvil/0979e8fc9f69a9.jpg",
+        "/assets/fanvil/f5fb22ac4f7ecd.jpg"
+      ]
+    },
+    {
+      "url": "/solution/TeamsSolution.html",
+      "title": "Teams Solution",
+      "slug": "teams-solution",
+      "source": "https://fanvil.com/solution/TeamsSolution.html",
+      "paragraphs": [],
+      "images": [
+        "/assets/fanvil/85e54d9c72ea90.jpg",
+        "/assets/fanvil/1f77ea817ab4bd.jpg",
+        "/assets/fanvil/2d2974e02e8f99.jpg",
+        "/assets/fanvil/c4b5683b756f2b.jpg"
+      ]
+    },
+    {
+      "url": "/solution/ZoomSolution.html",
+      "title": "Zoom Solution",
+      "slug": "zoom-solution",
+      "source": "https://fanvil.com/solution/ZoomSolution.html",
+      "paragraphs": [],
+      "images": [
+        "/assets/fanvil/390f1a03e0ceea.jpg",
+        "/assets/fanvil/2f13147743278d.jpg",
+        "/assets/fanvil/d5a0f152899741.jpg",
+        "/assets/fanvil/62cbe4fc234b30.jpg"
+      ]
+    },
+    {
+      "url": "/solution/Wire.html",
+      "title": "2-Wire Enterprise Office Solution",
+      "slug": "2-wire-enterprise-office-solution",
+      "source": "https://fanvil.com/solution/Wire.html",
+      "paragraphs": [
+        "Fanvil 2-Wire enterprise office solution can rapidly upgrade enterprise analog communication system to IP network at low cost by utilizing existing cables, greatly simplifying the installation process. It supports plug-and-play for 2-wire devices, with a power and network transmission distance of up to 300 meters, enhancing communication efficiency and user experience."
+      ],
+      "images": [
+        "/assets/fanvil/b56260b4f70d63.jpg",
+        "/assets/fanvil/c2b958b9e70acd.jpg",
+        "/assets/fanvil/bfee2418f668e1.jpg",
+        "/assets/fanvil/0012369a4f9bb1.jpg"
+      ]
+    },
+    {
+      "url": "/solution/ApartmentSolution.html",
+      "title": "Enterprise Solution",
+      "slug": "enterprise-solution",
+      "source": "https://fanvil.com/solution/ApartmentSolution.html",
+      "paragraphs": [
+        "Functional Integration, Cost Savings This solution integrates phone, intercom, broadcasting, and video surveillance into one system, saving investment while improving efficiency. It effectively meets the security management and communication needs of businesses.",
+        "Video Access Control, Enhanced Security Management By installing video access control systems in key areas, property and personal safety are effectively protected, enabling a comprehensive upgrade in security management.",
+        "Enhance Situational Awareness, Reduce Labor Costs The intercom and broadcast terminals support the ONVIF protocol, enabling easy integration with monitoring VMS. This allows the control center to achieve comprehensive situational awareness in warehouse management, reducing labor costs.",
+        "Timely Information Delivery, Enhanced Work Efficiency Using IP speakers, IP phones, and wireless intercoms to promptly relay information to employees simplifies daily operations and enhances work efficiency."
+      ],
+      "images": [
+        "/assets/fanvil/bb5fa81b31cb7a.jpg",
+        "/assets/fanvil/17ba025f6c3b40.jpg",
+        "/assets/fanvil/c478f3accdcf5d.jpg",
+        "/assets/fanvil/cf594a3f07b3fa.png"
+      ]
+    },
+    {
+      "url": "/solution/DGH.html",
+      "title": "Residential Solution",
+      "slug": "residential-solution",
+      "source": "https://fanvil.com/solution/DGH.html",
+      "paragraphs": [
+        "Internal Communication, Efficient Collaboration By utilizing office phones, video door access systems, mobile communication terminals, and intercom devices, an efficient internal communication system is established. This improves communication efficiency among visitors, residents, and property management, fostering collaboration among all parties.",
+        "Functional Integration, Save Investment The solution integrates phone systems, access control, public broadcasting, emergency intercom, wireless intercom, conference calling, and video surveillance into one unified platform, meeting the security management and communication needs of residential properties while saving on initial investment costs.",
+        "Timely Information Delivery, Improved Work Efficiency By using IP speakers, IP phones, and wireless intercoms, information is quickly delivered to employees. The integration of audio and video solutions simplifies daily operations in the community, enhancing overall efficiency.",
+        "Face Recognition Access Control, Upgraded Security Management Install face recognition video access control at key security areas, such as main entrances, to enable quick access for residents, ensuring the safety of property and personnel while achieving an upgrade in security management."
+      ],
+      "images": [
+        "/assets/fanvil/94dca74e4de131.jpg",
+        "/assets/fanvil/d45a1f198f72ab.jpg",
+        "/assets/fanvil/a4eccbc45b5858.jpg",
+        "/assets/fanvil/7e511217fd7287.png"
+      ]
+    },
+    {
+      "url": "/solution/CloudSolution.html",
+      "title": "Cloud Solution",
+      "slug": "cloud-solution",
+      "source": "https://fanvil.com/solution/CloudSolution.html",
+      "paragraphs": [
+        "Best Renovation Solution of Access Control System for Old Community",
+        "SIP Door Phone for Cloud Solution: Flexible, Diversified, and Easy Methods for Door Access"
+      ],
+      "images": [
+        "/assets/fanvil/31939e2c10e255.jpg",
+        "/assets/fanvil/60e1ed3b00feab.jpg",
+        "/assets/fanvil/83343e3cba4a81.jpg",
+        "/assets/fanvil/2882aab2c939a4.jpg"
+      ]
+    },
+    {
+      "url": "/solution/MedicalSolution.html",
+      "title": "Medical Solution",
+      "slug": "medical-solution",
+      "source": "https://fanvil.com/solution/MedicalSolution.html",
+      "paragraphs": [
+        "Clear Information at a Glance The Fanvil Nurse Call System ensures clear information at a glance, with the Nurse Console Phone displaying room and bed numbers for incoming calls. Different colors and ringtones highlight call types for quick, efficient response.",
+        "Instant Call, Continuous Care Support connection to various devices.In emergencies, patients can easily initiate a call for help anytime, anywhere.",
+        "Multiple Alert Methods for Timely Response Our solution ensures multiple alert methods for timely response, including door lights, corridor displays, amplified sounds, and handheld device forwarding, enabling caregivers to act quickly and efficiently.",
+        "Easy Deployment, Centralized Configuration The Fanvil nurse call system can be paired with the Device Link App for easy device information collection. Through Bluetooth, data syncs with the nurse console station A320i, allowing centralized configuration of extensions.",
+        "Multi-System Integration Integrates Fanvil broadcasting system and door phones, supporting emergency announcements, zone broadcasting, one-click calls, and remote door unlocking, reducing manpower and improving efficiency."
+      ],
+      "images": [
+        "/assets/fanvil/96b9cb7c7e79a4.jpg",
+        "/assets/fanvil/29bbf1daa8d66b.jpg",
+        "/assets/fanvil/2af590c554032b.jpg",
+        "/assets/fanvil/1ec33746740465.png"
+      ]
+    },
+    {
+      "url": "/solution/Hotel.html",
+      "title": "Hotel Solution",
+      "slug": "hotel-solution",
+      "source": "https://fanvil.com/solution/Hotel.html",
+      "paragraphs": [],
+      "images": [
+        "/assets/fanvil/074a7021ed087f.jpg",
+        "/assets/fanvil/8981ce77733691.jpg",
+        "/assets/fanvil/5440b9ddc33f6e.jpg",
+        "/assets/fanvil/e7307d82831330.jpg"
+      ]
+    },
+    {
+      "url": "/solution/IndustrialSolution.html",
+      "title": "Industrial Solution",
+      "slug": "industrial-solution",
+      "source": "https://fanvil.com/solution/IndustrialSolution.html",
+      "paragraphs": [],
+      "images": [
+        "/assets/fanvil/7c6b89362bd7c7.jpg",
+        "/assets/fanvil/147cdf31d5ab3d.jpg",
+        "/assets/fanvil/576ff24ec049ab.jpg",
+        "/assets/fanvil/a23845ba0b70a5.jpg"
+      ]
+    },
+    {
+      "url": "/solution/Economy.html",
+      "title": "Economy Hotel Solution",
+      "slug": "economy-hotel-solution",
+      "source": "https://fanvil.com/solution/Economy.html",
+      "paragraphs": [
+        "Internal Communication, Quick Response Using guest room phones, bathroom phones, and intercom terminals, the control center can quickly respond to customer needs, enhancing service quality and improving customer experience.",
+        "Video Access Control, Enhanced Security Management By installing video access control systems in key areas, property and personal safety are effectively protected, enabling a comprehensive upgrade in security management.",
+        "Timely Information Delivery, Improved Operational Efficiency By using IP speakers, intercom terminals, and wireless walkie-talkies, information is quickly communicated to customers and employees, streamlining daily management processes and enhancing overall operational efficiency.",
+        "Functional Integration, Reduced Investment Costs This solution integrates phone, intercom, public address, and video surveillance into a single system, saving investment while improving efficiency. In emergency situations, it enables efficient collaboration, providing stronger security for customers."
+      ],
+      "images": [
+        "/assets/fanvil/dadb519513c050.jpg",
+        "/assets/fanvil/baf1e5cd8cf607.jpg",
+        "/assets/fanvil/b9b35c8847f6ff.jpg",
+        "/assets/fanvil/f97b6278d1b296.png"
+      ]
+    },
+    {
+      "url": "/solution/Educational.html",
+      "title": "Educational Solution",
+      "slug": "educational-solution",
+      "source": "https://fanvil.com/solution/Educational.html",
+      "paragraphs": [
+        "Create A Safe Learning Environment The intercom terminals and IP speakers are equipped with features like sound detection, scream alarms, and keyword recognition, effectively enhancing the safety and protection of students and faculty.",
+        "Expand Staff Capabilities The intercom and environmental monitoring functions of the broadcast terminal enhance staff's awareness of their surroundings, enabling quick responses to on-site situations through voice communication.",
+        "Enhance Situational Awareness Capabilities The intercom and broadcast terminals support SIP and Onvif protocols, allowing integration with surveillance and communication systems. This enables the campus control center to achieve comprehensive awareness of students and staff.",
+        "Save Investment, Enhance Collaboration This solution integrates intercom, broadcasting, phone, and surveillance alarm systems into one, saving investment and improving efficiency. In emergencies, it enables efficient collaboration, providing enhanced protection for students and staff."
+      ],
+      "images": [
+        "/assets/fanvil/bfdd91ce1a8620.jpg",
+        "/assets/fanvil/e6448e81fe3062.jpg",
+        "/assets/fanvil/7b9c84897f02de.jpg",
+        "/assets/fanvil/684b5fd0b7de06.png"
+      ]
+    },
+    {
+      "url": "/solution/Parking4.html",
+      "title": "Parking Lots Solution",
+      "slug": "parking-lots-solution",
+      "source": "https://fanvil.com/solution/Parking4.html",
+      "paragraphs": [
+        "Functional Integration, Efficient Collaboration This solution integrates multiple functions, including access control, public broadcasting, emergency intercom, telephony, wireless intercom, conference calling, and video surveillance, fully meeting the security management and communication needs of the parking lot.",
+        "Clear Voice Transmission, Smooth Communication The solution offers exceptional voice quality, ensuring clear sound transmission in high-noise environments, enabling smooth communication among employees.",
+        "Stable, Reliable and Durable The terminal is designed to withstand extreme temperatures, dirt, noise, and damage, making it suitable for harsh environments and ensuring long-term, reliable performance.",
+        "Instant Information Delivery, Enhancing Communication Efficiency By using IP speakers, intercom terminals, and wireless intercoms, information can be quickly delivered to employees or drivers, streamlining operations and improving overall communication efficiency."
+      ],
+      "images": [
+        "/assets/fanvil/7273211308b8b8.jpg",
+        "/assets/fanvil/fabd22a8dbd6c8.jpg",
+        "/assets/fanvil/457c6a68b6a02f.jpg",
+        "/assets/fanvil/5e720c52d72572.png"
+      ]
+    },
+    {
+      "url": "/solution/SupermarketChainSolution.html",
+      "title": "Warehousing and Logistics Solution",
+      "slug": "warehousing-and-logistics-solution",
+      "source": "https://fanvil.com/solution/SupermarketChainSolution.html",
+      "paragraphs": [
+        "One-touch Call, Quick Response The control center can quickly respond to customer needs through intercom terminals, improve service quality and improve customer experience.",
+        "Timely Information Transmission, Improve Operational Efficiency By using IP speakers, intercom terminals, and wireless walkie-talkies, information is quickly communicated to customers and employees, streamlining daily management processes and enhancing overall operational efficiency.",
+        "Enhance Situational Awareness, Reduce Labor Costs The intercom and broadcast terminals support the ONVIF protocol, enabling easy integration with monitoring VMS. This allows the control center to achieve comprehensive situational awareness in warehouse management, reducing labor costs.",
+        "Functional Integration, Reduced Investment Costs This solution integrates phone, intercom, public address, and video surveillance into a single system, saving investment while improving efficiency. In emergency situations, it enables efficient collaboration, providing stronger security for customers."
+      ],
+      "images": [
+        "/assets/fanvil/4cb3207e34b6ff.jpg",
+        "/assets/fanvil/7af014d7621037.jpg",
+        "/assets/fanvil/11d8ffb9974e2c.jpg",
+        "/assets/fanvil/460db120d1c7d0.png"
+      ]
+    },
+    {
+      "url": "/solution/ScenicAreaSolution.html",
+      "title": "Retail Solution",
+      "slug": "retail-solution",
+      "source": "https://fanvil.com/solution/ScenicAreaSolution.html",
+      "paragraphs": [
+        "One-touch Call, Quick Response With the intercom terminal, staff can quickly respond to customer needs, improving the quality of self-service and enhancing the overall customer experience.",
+        "Instant Information Delivery, Improving Efficiency Using IP speakers, intercom terminals, and wireless intercoms, information is promptly delivered to customers and employees, streamlining daily operations and enhancing overall operational efficiency.",
+        "Enhance Situational Awareness, Reduce Labor Costs The intercom and broadcast terminals support the Onvif protocol, enabling integration with the monitoring VMS system . This allows the IT room to have full awareness of store staff, reducing reliance on manual labor and lowering labor costs.",
+        "Functional Integration, Reduced Investment Costs By integrating access control, intercom, broadcasting, surveillance, and wireless intercom systems into one solution, it saves on investment and enables efficient collaboration in emergencies, enhancing safety for both employees and customers."
+      ],
+      "images": [
+        "/assets/fanvil/e9c9a5317014ba.jpg",
+        "/assets/fanvil/365f56509b685e.jpg",
+        "/assets/fanvil/9d9ac4709ee90d.jpg",
+        "/assets/fanvil/501b370e4fefa7.png"
+      ]
+    }
+  ],
+  "failures": [
+    "The operation was aborted due to timeout"
+  ]
+}
