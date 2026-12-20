@@ -5,7 +5,7 @@ import CountUp from '@/components/CountUp';
 import { aboutBlocks, perks, faqLike, testimonials, branches, SITE } from '@/lib/site';
 import { products, solutions } from '@/lib/data';
 
-export const metadata = { title: 'About Us | Fanvil India', description: 'Fanvil India is an authorized supplier of Fanvil IP phones and intercoms, operated by DCNET Solutions.' };
+export const metadata = { title: 'About Us | Fanvil India', description: 'Fanvil India is an authorized supplier of Fanvil IP phones and intercoms' };
 
 export default function About() {
   const stats = [[2010, '', 'Serving India since'], [products.length, '+', 'Fanvil products'], [solutions.length, '', 'Industry solutions'], [branches.length, '', 'Offices across India']];

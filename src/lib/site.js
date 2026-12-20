@@ -27,7 +27,7 @@ export const perks = [
 
 export const aboutBlocks = [
   ['Who we are', 'Fanvil India is an authorized supplier of Fanvil IP phones, intercoms and Audio & Video IoT devices, operated by DCNET Solutions. We help businesses of every size find reliable VoIP products and put them to work.'],
-  ['Our story', 'DCNET has served the Indian telecom and VoIP market since 2010. Today our range spans IP phones, hotel phones, video door phones, paging, headsets and conferencing — all compatible with platforms such as Microsoft Teams, Zoom and 3CX.'],
+  ['Our story', 'Fanvil India has served the Indian telecom and VoIP market since 2010. Today our range spans IP phones, hotel phones, video door phones, paging, headsets and conferencing — all compatible with platforms such as Microsoft Teams, Zoom and 3CX.'],
   ['Our mission', 'To make business communication simple: dependable connectivity, higher productivity and complete VoIP solutions, backed by local advice and support.'],
 ];
 
