@@ -1,18 +1,17 @@
 import Link from 'next/link';
-import Icon, { categoryIcon } from './Icon';
+import Icon from './Icon';
+import CategoryMenu from './CategoryMenu';
 import MobileNav from './MobileNav';
 import NavLinks from './NavLinks';
 import Reveal from './Reveal';
-import { topCategories } from '@/lib/data';
+import { allCategories, topCategories } from '@/lib/data';
 import { SITE } from '@/lib/site';
 
 const links = [
   ['/', 'Home'],
   ['/products', 'Products'],
-  ['/latest-products', 'Latest Products'],
   ['/solutions', 'Solutions'],
   ['/eol-products', 'EOL Products'],
-  ['/best-sellers', 'Best Sellers'],
   ['/blog', 'Blog'],
   ['/about', 'About Us'],
   ['/contact', 'Contact Us'],
@@ -24,7 +23,7 @@ export function Shell({ children }) {
       <Reveal />
       <div className="topbar">
         <div className="wrap topbar-in">
-          <span>Authorized supplier of genuine Fanvil IP phones across India · operated by DCNET Solutions</span>
+          <span>Authorized supplier of genuine Fanvil IP phones across India</span>
           <span className="topbar-links">
             <a href={SITE.tel}><Icon name="phone" size={14} /> {SITE.phone}</a>
             <a href={`mailto:${SITE.email}`}><Icon name="mail" size={14} /> {SITE.email}</a>
@@ -46,16 +45,7 @@ export function Shell({ children }) {
         </div>
         <div className="navbar">
           <div className="wrap navbar-in">
-            <details className="catmenu">
-              <summary><Icon name="grid" size={18} /> All categories <Icon name="down" size={16} /></summary>
-              <div className="catmenu-panel">
-                {topCategories.map((c) => (
-                  <Link key={c.slug} href={`/products?category=${c.slug}`}>
-                    <Icon name={categoryIcon[c.slug]} size={18} /> {c.title} <small>{c.count}</small>
-                  </Link>
-                ))}
-              </div>
-            </details>
+            <CategoryMenu categories={allCategories} />
             <nav className="nav" aria-label="Main">
               <NavLinks links={links} />
             </nav>
@@ -71,16 +61,14 @@ export function Shell({ children }) {
         <div className="wrap footer-grid">
           <div>
             <img src="/assets/images/logo/logoo.webp" alt="Fanvil India" height="44" className="footer-logo" />
-            <p>Fanvil India — authorized supplier of Fanvil IP phones, intercoms and Audio &amp; Video IoT devices, operated by {SITE.operator}.</p>
+            <p>Transform the way businesses connect, communicate, and collaborate with Fanvil’s Audio & Video IoT (A&V-IoT) solutions. Built for the evolving demands of modern workplaces.</p>
           </div>
           <div>
             <h6>Explore</h6>
             <Link href="/products">Products</Link>
-            <Link href="/latest-products">Latest Products</Link>
             <Link href="/eol-products">EOL Products</Link>
             <Link href="/solutions">Solutions</Link>
             <Link href="/blog">Blog</Link>
-            <Link href="/best-sellers">Best Sellers</Link>
           </div>
           <div>
             <h6>Company</h6>

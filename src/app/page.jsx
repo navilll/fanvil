@@ -5,7 +5,7 @@ import Rail from '@/components/Rail';
 import Tabs from '@/components/Tabs';
 import { ProductCard } from '@/components/Shell';
 import CountUp from '@/components/CountUp';
-import { topCategories, solutions, products, byName, findModel, inCategory } from '@/lib/data';
+import { topCategories, solutions, products, findProduct, findModel, inCategory } from '@/lib/data';
 import { perks, branches, testimonials, SITE } from '@/lib/site';
 import blog from '@/data/fanvil-blogs.json';
 
@@ -20,17 +20,74 @@ const heroDefs = [
 
 export default function Home() {
   const slides = heroDefs.map((d) => ({ ...d, product: findModel(d.m) })).filter((s) => s.product);
-  const featured = byName(['V67', 'V66 Pro', 'V65', 'V64', 'i66', 'i63', 'H5W', 'X210', 'A320', 'DH602D']);
+  const featuredCategorySlugs = [
+    'x-series-ip-phone-call-center-phone',
+    'v-series-business-ip-phone',
+    'a-series-android-touch-screen-ip-phone',
+    'xu-series-business-ip-phone',
+    'linkvil-wireless-uc-products',
+    'x300-series-business-ip-phone',
+    'h-series-hotel-ip-phone',
+    'sip-security-industry-products',
+    'door-phone',
+    'indoor-station',
+  ];
+  const featuredPinned = [
+    findModel('X7A'),
+    findModel('V67'),
+    findModel('Fanvil A330'),
+  ].filter(Boolean);
+  const featuredCategoryProducts = featuredCategorySlugs
+    .map((slug) => ({
+      slug,
+      product: inCategory(slug)[0],
+      title: topCategories.find((category) => category.slug === slug)?.title || slug,
+    }))
+    .sort((a, b) => b.title.localeCompare(a.title))
+    .map(({ slug, product }) => {
+      if (slug === 'x-series-ip-phone-call-center-phone') return featuredPinned[0];
+      if (slug === 'v-series-business-ip-phone') return featuredPinned[1];
+      if (slug === 'a-series-android-touch-screen-ip-phone') return featuredPinned[2];
+      return product;
+    })
+    .filter((p, index, list) => p && !list.slice(0, index).some((item) => item?.slug === p.slug));
+  const featured = [...featuredPinned, ...featuredCategoryProducts]
+    .filter((p, index, list) => p && !list.slice(0, index).some((item) => item?.slug === p.slug))
+    .slice(0, 10);
   const promoA = findModel('V66 Pro');
   const promoB = findModel('i63');
   const tabDefs = [
-    ['Desk phones', 'v-series-business-ip-phone'],
-    ['Door & intercom', 'audio-video-intercom'],
-    ['Hotel phones', 'h-series-hotel-ip-phone'],
-    ['Headsets', 'headset'],
+    ['Desk phones and speakers', 'v-series-business-ip-phone', [
+      'a320i-nurse-console-phone',
+      'x6u-high-end-ip-phone',
+      'x3sg-ip-phone',
+      'a233-horn-speaker',
+      'a212-wall-mounted-speaker',
+      'a201-ceiling-speaker',
+      'v65-prime-business-phone',
+      'v64-prime-business-phone',
+    ]],
+    ['Door & intercom', 'audio-video-intercom', null],
+    ['Hotel phones', 'h-series-hotel-ip-phone', null],
+    ['Headsets', 'headset', null],
   ];
-  const tabs = tabDefs.map(([label, slug]) => ({ label, slug, products: inCategory(slug).slice(0, 8) })).filter((t) => t.products.length);
-  const trending = byName(['X210', 'A320', 'V64', 'i60']).concat(products.filter((p) => p.category === 'Indoor Station')).slice(0, 6);
+  const tabs = tabDefs.map(([label, slug, slugs]) => ({
+    label,
+    slug,
+    products: slugs ? slugs.map(findProduct).filter(Boolean) : inCategory(slug).slice(0, 8),
+  })).filter((t) => t.products.length);
+  const trendingCategorySlugs = [
+    'x-series-ip-phone-call-center-phone',
+    'v-series-business-ip-phone',
+    'a-series-android-touch-screen-ip-phone',
+    'xu-series-business-ip-phone',
+    'linkvil-wireless-uc-products',
+    'x300-series-business-ip-phone',
+  ];
+  const trending = trendingCategorySlugs
+    .map((slug) => inCategory(slug)[1])
+    .filter((p, index, list) => p && !featured.some((item) => item.slug === p.slug) && !list.slice(0, index).some((item) => item?.slug === p.slug))
+    .slice(0, 6);
 
   return (
     <>
