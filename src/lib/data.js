@@ -2,7 +2,10 @@ import data from '@/data/fanvil.json';
 
 export const products = data.products;
 export const solutions = data.solutions;
-export const allCategories = data.categories;
+export const allCategories = data.categories.map((c) => ({
+  ...c,
+  count: products.filter((p) => p.categorySlug === c.slug || p.categorySlugs?.includes(c.slug)).length,
+}));
 
 // Top-level categories (3 path segments in the sheet URL), with a cover image taken from a product in that category.
 export const topCategories = data.categories

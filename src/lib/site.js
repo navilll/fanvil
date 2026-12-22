@@ -1,7 +1,7 @@
 // Content gathered from fanvilindia.com (paraphrased where long).
 export const SITE = {
   name: 'Fanvil India',
-  operator: 'DCNET Solutions',
+  operator: 'Fanvil India',
   phone: '+91 9880067000',
   tel: 'tel:+919880067000',
   email: 'info@dcnetindia.com',
@@ -14,8 +14,8 @@ export const branches = [
   { city: 'Mysuru', tag: 'Registered office', address: '2704/8, 7th Main, Shivalay, Yadavgiri, Mysuru, Karnataka 570020', phone: '+91 9880067000', email: 'sharad@dcnetindia.com', hours: ['Mon–Fri 10:30 AM – 6:30 PM', 'Sat 11:00 AM – 4:00 PM'] },
   { city: 'Bengaluru', tag: 'Head office', address: 'DCNET Building, No 28, 5th Cross, 6th Main Rd, Mico Layout, BTM 2nd Stage, Bengaluru 560076', phone: '+91 9945160901', email: 'raviyadav@dcnetindia.com', hours: ['Mon–Fri 10:00 AM – 7:00 PM', 'Sat 10:30 AM – 6:30 PM'] },
   { city: 'Mumbai', tag: 'Branch', address: 'Shop No. 6, Ground Floor, Shri Sai Samarth CHS, Jivdaya Lane, Ghatkopar West, Mumbai 400086', phone: '+91 7996267000', email: 'mohan@dcnetindia.com', hours: ['Mon–Fri 10:00 AM – 7:00 PM', 'Sat 10:30 AM – 6:30 PM'] },
-  { city: 'Delhi', tag: 'Branch', address: 'B87, Pipal Road, Near Pillar No. 754, Dwarka Mohan Garden, Block B, Nawada, New Delhi 110059', phone: '+91 7090967000', email: 'pankaj@dcnetindia.com', hours: ['Mon–Fri 10:00 AM – 7:00 PM', 'Sat 10:30 AM – 6:30 PM'] },
-  { city: 'Noida', tag: 'Branch', address: 'E-57, Ground Floor, Sector-3, Noida, Uttar Pradesh 201301', phone: '+91 7090967000', email: 'techsupport@dcnetindia.com', hours: ['Mon–Fri 10:00 AM – 7:00 PM', 'Sat 10:30 AM – 6:30 PM'] },
+  { city: 'Delhi', tag: 'Branch', address: 'B87, Pipal Road, Near Pillar No. 754, Dwarka Mohan Garden, Block B, Nawada, New Delhi 110059', phone: '+91 7090967000', email: 'msharma@dcnetindia.com', hours: ['Mon–Fri 10:00 AM – 7:00 PM', 'Sat 10:30 AM – 6:30 PM'] },
+  { city: 'Noida', tag: 'Branch', address: 'E-57, Ground Floor, Sector-3, Noida, Uttar Pradesh 201301', phone: '+91 7090967000', email: 'msharma@dcnetindia.com', hours: ['Mon–Fri 10:00 AM – 7:00 PM', 'Sat 10:30 AM – 6:30 PM'] },
 ];
 
 export const perks = [

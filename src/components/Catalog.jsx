@@ -2,6 +2,7 @@
 import { useMemo, useState } from 'react';
 import { ProductCard } from './Shell';
 import Icon from './Icon';
+import CategoryMenu from './CategoryMenu';
 
 const PAGE = 24;
 
@@ -31,22 +32,19 @@ export default function Catalog({ products, categories, initialQuery = '', initi
   return (
     <div className="wrap section catalog">
       <aside className="filters">
-        <button className="all-categories" type="button" onClick={() => pick('')}>
-          <span className="all-categories-label"><Icon name="grid" size={16} />All categories</span>
-          <Icon name="down" size={14} />
-        </button>
+        <CategoryMenu categories={categories} onPick={pick} total={products.length} />
         <div className="fbox search-box">
           <div className="finput"><Icon name="search" size={16} /><input value={q} onChange={(e) => { setQ(e.target.value); setLimit(PAGE); }} placeholder="Model or keyword" aria-label="Filter products" /></div>
         </div>
         <div className="fbox categories-box">
           <h4>Categories</h4>
-          <div className="category-scroll" role="region" aria-label="Product categories" tabIndex={0}>
+          <div className="category-scroll" data-lenis-prevent role="region" aria-label="Product categories" tabIndex={0}>
             <button className={!cat ? 'on' : ''} onClick={() => pick('')}>
               All products <span>{products.length}</span>
             </button>
             {categories.map((c) => (
               <button key={c.slug} className={cat === c.slug ? 'on' : ''} onClick={() => pick(c.slug)}>
-                {c.title} <span>{products.filter((p) => inCat(p, c.slug)).length}</span>
+                {c.title} <span>{c.count}</span>
               </button>
             ))}
           </div>
