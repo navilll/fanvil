@@ -14,6 +14,7 @@ const links = [
   ['/eol-products', 'EOL Products'],
   ['/blog', 'Blog'],
   ['/about', 'About Us'],
+  ['/locations', 'Locations'],
   ['/contact', 'Contact Us'],
 ];
 
@@ -73,6 +74,7 @@ export function Shell({ children }) {
           <div>
             <h6>Company</h6>
             <Link href="/about">About Us</Link>
+            <Link href="/locations">Locations</Link>
             <Link href="/contact">Contact Us</Link>
             {topCategories.slice(0, 2).map((c) => <Link key={c.slug} href={`/products?category=${c.slug}`}>{c.title}</Link>)}
           </div>
